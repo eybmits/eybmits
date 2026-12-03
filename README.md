@@ -2,18 +2,11 @@
 
 *Conjectures and open problems resolved along the way*
 
-Two questions arose while I was working on other problems. In both, the goal is to find distinct inputs with the same image. One has a one-page proof using matroid intersection. The other leads to a quantum search algorithm for short codewords.
+Every so often, a side question in my research leads to a result worth publishing in its own right. I collect those proofs, counterexamples, and algorithms here, and I’ll keep adding to the collection as I write them up.
 
-## Binary collisions modulo four
+## Results
 
-For an $n$-row matrix modulo four with $n \ge 1$ and at least $3n$ columns, a deterministic polynomial-time algorithm finds two distinct binary vectors with the same image. This gives counterexamples to Conjectures B.2 and B.4 of Chen et al.
-
-[Read the one-page proof (PDF)](results/mod4-collisions/proof.pdf) · [See the conjectures and parameter choices](results/mod4-collisions/)
-
-## A short codeword at the binary Hamming bound
-
-A parity-check matrix of rank $r$ assigns at most $2^r$ syndromes. If a Hamming ball contains more words than that, two must share a syndrome. For code length $n$, a bounded-error quantum algorithm finds such a pair in worst-case time $2^{0.0855n+o(n)}$ with that many classical table words readable in superposition.
-
-The Python certificate checks the numerical inequalities behind the exponent. The Lean proof verifies that a colliding pair yields a short, nonzero codeword.
-
-[Read the proof (PDF)](results/hamming-bound-witnesses/proof.pdf) · [Reproduce the checks](results/hamming-bound-witnesses/#what-you-can-check) · [Inspect the Lean proof](results/hamming-bound-witnesses/lean/Witness.lean)
+| Problem | Result | Why it matters | Proof and further reading |
+| --- | --- | --- | --- |
+| <a name="binary-collisions-modulo-four"></a>[Binary collisions modulo four](results/mod4-collisions/) | For $n \ge 1$ rows and at least $3n$ columns, matroid intersection finds a binary collision in deterministic polynomial time. | This gives counterexamples to two small-modulus SIS hardness conjectures of Chen et al., B.2 and B.4. | [One-page proof (PDF)](results/mod4-collisions/proof.pdf) · [Conjectures and parameter choices](results/mod4-collisions/#which-conjectures-does-this-refute) |
+| <a name="a-short-codeword-at-the-binary-hamming-bound"></a>[Short codewords at the binary Hamming bound](results/hamming-bound-witnesses/) | When a Hamming ball in $n$ binary coordinates contains more words than syndromes, bounded-error quantum search finds a collision in worst-case time $2^{0.0855n+o(n)}$ using that many classical table words readable in superposition. | The search yields a nonzero codeword of weight at most twice the ball’s radius, even if the ball exceeds the syndrome count by a single word. | [Proof (PDF)](results/hamming-bound-witnesses/proof.pdf) · [Interval certificate](results/hamming-bound-witnesses/checks/comparator_certificate.py) · [Witness lemma (Lean)](results/hamming-bound-witnesses/lean/Witness.lean) |
