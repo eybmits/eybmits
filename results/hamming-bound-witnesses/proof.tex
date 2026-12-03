@@ -1,0 +1,183 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Finding a short codeword at the binary Hamming bound},
+ pdfauthor={Markus Baumann}}
+\newtheorem*{theorem}{Theorem}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\dist}{\operatorname{dist}}
+\title{Finding a short codeword at the binary Hamming bound}
+\author{Markus Baumann}
+\date{}
+\begin{document}
+\maketitle
+
+Let $H$ be a binary parity-check matrix of rank $r$ on $n$ columns. A vector
+$x$ has syndrome $Hx$, with arithmetic over $\F$. Write $B(n,w)$ for the
+vectors of weight at most $w$ and $V(n,w)=|B(n,w)|$. If $V(n,w)>2^r$,
+counting guarantees two distinct vectors of the ball with the same syndrome.
+The search formulation appears in Bennett, Ghentiyala and
+Stephens-Davidowitz~\cite{bgs}. We prove the length bound for finding a pair.
+
+\begin{theorem}
+On every input satisfying $V(n,w)>2^r$, a quantum algorithm outputs such a
+pair with probability at least $2/3$. Its worst-case time and its number of
+classical table words are each at most $2^{0.0855n+o(n)}$. Table construction
+is included. The algorithm uses polynomially many working qubits and can
+read the fixed classical table in superposition, at polynomial cost per
+lookup on an address of $O(n)$ bits.
+\end{theorem}
+
+A short kernel word suffices. Given $0\ne c\in\ker H$ with $\wt(c)\le 2w$,
+split its support into two disjoint sets of size at most $w$. Their indicators
+are distinct and have the same syndrome because their sum is $c$. Compute
+the first overflowing radius $v\le w$ by summing binomial coefficients. We
+will find a word of weight at most $2v$. If $2v\ge n$, elimination already
+supplies one, since the strict promise implies $r<n$.
+
+\section{Packing after cancelling pivot coordinates}
+
+The ball may exceed the syndrome count by a single word. To get many useful
+pairs for quantum search, we look on an auxiliary sphere.
+Cancelling a syndrome bit halves the number of possible syndromes but may
+increase distances. The construction below controls that increase by putting
+all free coordinates on a single Hamming sphere. Discard dependent rows.
+Choose $p\le r$ independent columns and make them pivots by row operations
+and a column permutation. For a free vector $x$ of weight $t$ on $N=n-p$
+coordinates, form its lift
+\[
+ H'=\begin{pmatrix}I_p&A\\0&C\end{pmatrix},
+ \qquad z(x)=(Ax,x),\qquad H'z(x)=(0,Cx).
+\]
+The lifts are distinct and have only $Q=2^{r-p}$ possible syndromes.
+Define
+\[
+ D=2v+1+\mathbf{1}_{p=0},\qquad L=p/2+2t(1-t/N).
+\]
+If $D>L$, at most $K=\lfloor D/(D-L)\rfloor$ lifts can all be pairwise
+farther than $2v$. Indeed, if $a_i$ of $s$ lifts have a one in coordinate $i$,
+the sum of ordered pairwise distances is $2\sum_i a_i(s-a_i)$. A pivot
+coordinate contributes at most $s^2/2$. On free coordinates the counts sum
+to $st$, so Cauchy--Schwarz bounds their total contribution by
+$2s^2t(1-t/N)$. Hence the sum is at most $s^2L$. If every pair is far, its
+distance is at least $D$ (on a constant-weight sphere distances are even
+when $p=0$). Thus $s(s-1)D\le s^2L$, as required. Also $K\le 2ND$,
+since $2N(D-L)$ is a positive integer.
+
+\section{Finding a close pair}
+
+Suppose the finite tests $D>L$ and $\binom Nt\ge 2KQ$ hold. Take the
+first $U=2KQ$ weight-$t$ vectors in lexicographic order. Binomial counts
+convert between vectors and indices in polynomial time. Join indices whose
+lifts have equal syndromes and distance at most $2v$. In a maximal matching
+the unmatched vertices in each syndrome class are pairwise far. At most
+$KQ=U/2$ vertices are unmatched, so at least $U/2$ have distinct partners.
+The algorithm only needs the existence of this matching.
+
+Sample $b=\lceil U^{1/3}\rceil$ distinct indices uniformly. Sort their lifts
+by syndrome and scan each bucket for a close pair. Until one is found, the
+packing bound limits each scanned prefix to $K$ entries, so sorting and
+scanning take $O^*(b)$ time and classical words. Here $O^*$ suppresses
+polynomial factors in $n$; all indices and words have polynomial bit length.
+On an internal hit, return the sum of the two lifts, undoing the column
+permutation. It is nonzero, belongs to the kernel, and has weight at most $2v$.
+
+The expected number of sampled matched vertices is at least $b/2$. Since
+the count is at most $b$, it reaches $b/4$ with probability at least $1/3$.
+If there was no internal hit, all partners of these vertices are outside the
+sample. Mark an index exactly when its lift has a distinct close partner in
+the stored bucket of its syndrome. Reversible binary search and at most
+$K$ distance comparisons suffice per predicate evaluation. A marked index
+and its stored partner give the desired kernel word.
+
+On a domain of size $U$ with at least $m$ marked indices, bounded-error
+quantum search finds one with constant probability in $O(\sqrt{U/m})$
+predicate calls, given the lower bound $m$, even if the exact count is
+unknown~\cite{bbht}. Use a fixed cap for $m=\max(1,\lceil b/4\rceil)$
+and verify any returned pair. The good sample event gives either an internal
+hit or this many marked indices. A constant number of fresh trials gives
+success probability at least $2/3$. Both $b$ and $\sqrt{U/b}$ are
+$O^*(2^{(r-p)/3})$, as $K$ is polynomial. The table is classical during
+construction and read-only during quantum search. Uniform subset sampling
+can use successive choices without replacement in a sparse permutation
+table. Drawing each integer by rejection with a cap of $O(n)$ attempts
+makes the overall failure probability arbitrarily small at polynomial
+overhead.
+
+\section{Why the exponent is uniform in the rank}
+
+Set $B=0.2565$ and let $h(a)=-a\log_2 a-(1-a)\log_2(1-a)$, continuously
+extended to the endpoints. Consider any sequence of promised instances with
+$n\to\infty$ and $2v<n$. Pass to a subsequence on which $v/n\to a\in[0,1/2]$.
+From $V(n,v-1)\le 2^r<V(n,v)\le(n+1)V(n,v-1)$ and the binomial
+entropy estimate $\log_2 V(n,v)=nh(v/n)+O(\log n)$, we get $r/n\to h(a)$.
+If $a=0$, enumeration of all pairs in the ball takes $2^{o(n)}$ time.
+For the remaining limits take a closed interval $[l,u]$ containing $a$ in
+the equal partition of $[0,1/2]$ into $100{,}000$ intervals. Write $R=h(u)$.
+The finite certificate described below verifies at least one of the following
+cases on each interval.
+
+\paragraph{Small rank.}
+If $R\le B$, then $0<a<1/2$. Take $p=0$ and $t=\lfloor zn\rfloor$ with
+$a<z<1/2$ close enough that $z(1-z)<a$. This is possible since
+$a(1-a)<a$. Then $L/n\to 2z(1-z)<2a$ while
+$n^{-1}\log_2\binom nt\to h(z)>h(a)$. These strict inequalities imply both
+finite tests eventually, and $r-p\le Bn+o(n)$.
+
+\newpage
+\paragraph{Shortening.}
+If $4l>R$, retain $r$ independent columns and $d=\min(n-r,\lceil
+\log_2(2n)\rceil)$ further columns. The kernel on these coordinates has
+dimension $d$, so it can be enumerated in polynomial time. If $d=n-r$,
+this is the entire kernel and the promise supplies a short word.
+Otherwise each active coordinate occurs in half the vectors of the
+subspace. The average weight over its nonzero words is at most
+$(r+d)2^{d-1}/(2^d-1)=r/2+O(\log n)$. Since $2a\ge 2l>R/2\ge h(a)/2$,
+this average is below $2v$ eventually. Enumeration therefore finds a
+short word. Extend it by zeros to all $n$ positions.
+
+\paragraph{Pivot packing.}
+In the remaining case the certificate finds rationals $0<\eta<h(l)$
+and $0<z<1/2$ such that
+\[
+ R-\eta\le B,\quad (1-\eta)h(z)>R-\eta,\quad
+ \eta/2+2(1-\eta)z(1-z)<2l .
+\]
+Take $p=\lfloor\eta n\rfloor$ and $t=\lfloor z(n-p)\rfloor$. Eventually
+$p\le r$. The last inequality gives $L<D$; the middle gives an exponential
+margin between $\binom Nt$ and $Q$, by the binomial entropy estimate.
+It absorbs the polynomial factor $2K$. Finally $r-p\le Bn+o(n)$.
+
+\paragraph{Certificate and algorithm choice.}
+The public \href{https://github.com/eybmits/eybmits/blob/fc8cd9749f21df7884ec3af698da2b4d725f5418/results/hamming-bound-witnesses/checks/comparator_certificate.py}{interval checker}
+certifies $8{,}627$ small-rank, $68{,}714$ shortening and $22{,}659$ pivot
+intervals. It bounds each logarithm and entropy arithmetic operation outwards.
+In the pivot case it tests the displayed inequalities on finite decimals,
+using a floating-point estimate only to propose $z$.
+The checker runs with Python's standard library. The \href{https://github.com/eybmits/eybmits/blob/fc8cd9749f21df7884ec3af698da2b4d725f5418/results/hamming-bound-witnesses/data/verification.txt}{archived output}
+records the counts and slack.
+
+On an actual input, try shortening, enumerate the polynomially many integer
+$(p,t)$ to test the two finite inequalities exactly, and use the largest
+feasible $p$. Choose between this search and exhaustive ball-pair
+enumeration by the smaller of $2^{(r-p)/3}$ and $V(n,v)^2$, omitting the
+first option if no pair of parameters passes. Both estimates suppress only
+polynomial factors. Every sequence of inputs admits a subsequence covered
+by the argument above; a sequence exceeding the claimed exponent by a fixed
+positive amount would therefore yield a contradiction. Taking $B/3=0.0855$
+gives the stated worst-case bounds.\hfill$\square$
+
+\begin{thebibliography}{2}
+\bibitem{bgs} H. Bennett, S. Ghentiyala and N. Stephens-Davidowitz.
+\href{https://doi.org/10.4230/LIPIcs.ITCS.2025.14}{The More the Merrier!
+On Total Coding and Lattice Problems and the Complexity of Finding
+Multicollisions}. ITCS 2025, Corollary~13.
+\bibitem{bbht} M. Boyer, G. Brassard, P. H\o yer and A. Tapp.
+\href{https://arxiv.org/abs/quant-ph/9605034}{Tight bounds on quantum searching}.
+\emph{Fortschritte der Physik} 46 (1998), 493--505.
+\end{thebibliography}
+\end{document}

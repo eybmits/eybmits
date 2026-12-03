@@ -12,8 +12,8 @@ For an $n$-row matrix modulo four with $n \ge 1$ and at least $3n$ columns, a de
 
 ## A short codeword at the binary Hamming bound
 
-A parity-check matrix of rank $r$ assigns at most $2^r$ syndromes. If a Hamming ball contains more words than that, two must share a syndrome. For code length $n$, the preprint gives a worst-case quantum algorithm that finds such a pair in $2^{0.0855n+o(n)}$ time with that many classical table words readable in superposition.
+A parity-check matrix of rank $r$ assigns at most $2^r$ syndromes. If a Hamming ball contains more words than that, two must share a syndrome. For code length $n$, a bounded-error quantum algorithm finds such a pair in worst-case time $2^{0.0855n+o(n)}$ with that many classical table words readable in superposition.
 
-The Python certificate checks the numerical inequalities behind the exponent. The Lean proof verifies that a colliding pair yields a short, nonzero codeword. Independent review of the preprint is pending.
+The Python certificate checks the numerical inequalities behind the exponent. The Lean proof verifies that a colliding pair yields a short, nonzero codeword.
 
-[Read the preprint (PDF)](results/hamming-bound-witnesses/preprint.pdf) · [Reproduce the checks](results/hamming-bound-witnesses/#what-you-can-check) · [Inspect the Lean proof](results/hamming-bound-witnesses/lean/Witness.lean)
+[Read the proof (PDF)](results/hamming-bound-witnesses/proof.pdf) · [Reproduce the checks](results/hamming-bound-witnesses/#what-you-can-check) · [Inspect the Lean proof](results/hamming-bound-witnesses/lean/Witness.lean)

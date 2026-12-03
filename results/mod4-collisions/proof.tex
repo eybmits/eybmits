@@ -1,0 +1,76 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage[hidelinks,pdfauthor={Markus Baumann},pdftitle={Binary collisions modulo four}]{hyperref}
+\newtheorem*{theorem}{Theorem}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\Z}{\mathbb Z}
+
+\begin{document}
+\begin{center}
+  {\LARGE Binary collisions modulo four\par}
+  \vspace{5pt}
+  {\large Markus Baumann\par}
+\end{center}
+
+\noindent Chen et al. conjecture that certain short signed relations among matrix
+columns are hard to find. At modulus four, two distinct subsets with the same sum
+give such a relation by subtraction.
+
+\begin{theorem}
+For \(n\ge1\) and \(m\ge3n\), a deterministic polynomial-time algorithm takes any
+\(A\in(\Z/4\Z)^{n\times m}\) and finds distinct \(x,y\in\{0,1\}^m\) with
+\(Ax=Ay\bmod 4\).
+\end{theorem}
+
+\noindent\textit{Route to the proof.}
+For a list of columns generating \(H\), first look for a nonempty subset with
+sum zero in \(H/2H\). Its sum then belongs to \(2H\). Reversing the sign of a
+column \(a_i\) changes the sum by \(-2a_i\), so signs can cancel the sum if
+the doubles on the subset span \(2H\). This suggests looking for columns
+whose doubles are independent and whose inclusion in the subset can be prescribed.
+
+\begin{proof}
+Let \(E\) index the columns. Set \(u=\dim_{\F}(2H)\) and
+\(e=|E|-\log_2|H|\). We prove by induction on \(u\) that \(e>0\) and \(e\ge u\)
+suffice. Initially \(|H|\le4^n\) and \(u\le n\), so \(m\ge3n\) implies both.
+The surjective column map \(P:\F^E\to H/2H\) has kernel \(U\) of dimension
+\(d=e+u\), since \(\dim(H/2H)=\log_2|H|-u\). All dimensions below are over
+\(\F\). If \(u=0\), any nonzero vector of \(U\) has support with sum zero and thus collides with the zero vector.
+
+Suppose \(u>0\). On \(E\) take the linear matroids represented by the doubles
+\(2a_i\) and by the coordinate maps \(s\mapsto s_i\) on \(U\). Let \(p\) be
+the maximum size of a common independent set. If \(p=u\), the doubles on such
+a set span \(2H\). Independence of the coordinate maps makes the projection
+onto those coordinates surjective, so some \(s\in U\) is one on that set.
+Its support is nonempty. Binary elimination gives sign changes canceling its
+sum, as above. The positive and negative supports give distinct \(x,y\).
+
+If \(p<u\), write \(H_J=\langle a_i:i\in J\rangle\),
+\(b(J)=\dim(2H_J)\), and \(t(J)=\dim P(\F^J)\) for \(J\subseteq E\),
+identifying \(\F^J\) with the vectors supported on \(J\). The coordinate
+matroid has rank \(d-|J|+t(J)\) on \(E\setminus J\), since its projection
+kernel is \(U\cap\F^J\). The matroid intersection min--max theorem supplies a
+minimizer \(J\) with \(p=b(J)+d-|J|+t(J)\). Put \(u'=b(J)\) and
+\(e'=|J|-\log_2|H_J|\). As \(\log_2|H_J|=t(J)+\dim(H_J\cap 2H)\),
+\[
+e'-u'=e+u-p-\dim(H_J\cap 2H)\ \ge\ (e-u)+(u-p)>0.
+\]
+Thus \(e'>0\), \(e'\ge u'\), and \(u'\le p<u\). Apply induction to the
+columns in \(J\), using \(H_J/2H_J\), and extend the resulting collision by
+zeros. There are at most \(u\le n\) restrictions. Subgroup normal forms,
+binary elimination, and linear matroid intersection (including its minimizing
+cut) are deterministic polynomial-time computations.
+\end{proof}
+
+\noindent\textit{Consequence.}
+The nonzero difference \(x-y\in\{-1,0,1\}^m\) solves the required signed
+relation. In \href{https://eprint.iacr.org/2024/256.pdf}{Chen et al.,
+\emph{Fiat--Shamir for Bounded-Depth Adversaries}, Appendix B}, take
+\(q=4\), \(k=2\), \(\varepsilon=1/2\), and \(m=\lfloor n^{3/2}\rfloor\).
+For \(n\ge9\), \(3n\le m\le n^{k-\varepsilon}\) and \(m=O(n^{1+\varepsilon})\).
+This gives a counterexample to Conjectures B.2 and B.4.
+\end{document}

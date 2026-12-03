@@ -1,6 +1,6 @@
 # Binary collisions modulo four
 
-[Read the one-page proof (PDF)](proof.pdf) · [Read the proof on GitHub](proof.md)
+[Read the one-page proof (PDF)](proof.pdf) · [LaTeX source](proof.tex) · [Original proof on GitHub](proof.md)
 
 Given a matrix $A$ modulo four, can we efficiently find two different binary vectors that have the same image under $A$?
 
@@ -14,6 +14,6 @@ Chen et al. state two small-modulus SIS hardness conjectures in Appendix B of *F
 
 The proof uses linear matroid intersection. A sufficiently large common independent set gives a support on which signs can be chosen to cancel the column sum. In the other case, the minimizing cut gives a smaller instance to which the same argument applies. The rank decreases at each restriction.
 
-The PDF typesets the original written proof, also included here as Markdown. [Source revision, `3263630` (private archive)](https://github.com/eybmits/mod4-collisions/blob/326363052ba86da61e6c6c2811334ef32c0d8eec/proof.md)
+The note develops the matroid argument from the original proof. [Source revision, `3263630` (private archive)](https://github.com/eybmits/mod4-collisions/blob/326363052ba86da61e6c6c2811334ef32c0d8eec/proof.md)
 
 [← Proofs in Passing](../../README.md)
