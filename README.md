@@ -17,7 +17,7 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 [![Proofs in Passing — open the collection](https://raw.githubusercontent.com/eybmits/eybmits/proofs-in-passing/assets/proofs-in-passing.png)](https://github.com/eybmits/eybmits/tree/proofs-in-passing#readme)
 
-In [**Proofs in Passing**](https://github.com/eybmits/eybmits/tree/proofs-in-passing#readme), I collect answers to questions that came up in my research. Start with the [one-page proof for binary collisions modulo four](https://github.com/eybmits/eybmits/blob/proofs-in-passing/results/mod4-collisions/proof.pdf) or explore the [Hamming-bound preprint and its reproducible checks](https://github.com/eybmits/eybmits/tree/proofs-in-passing/results/hamming-bound-witnesses). The preprint is awaiting independent review.
+In [**Proofs in Passing**](https://github.com/eybmits/eybmits/tree/proofs-in-passing#readme), I collect answers to questions that came up in my research. Start with the [one-page proof for binary collisions modulo four](https://github.com/eybmits/eybmits/blob/proofs-in-passing/results/mod4-collisions/proof.pdf) or explore the [Hamming-bound preprint and its reproducible checks](https://github.com/eybmits/eybmits/tree/proofs-in-passing/results/hamming-bound-witnesses).
 
 ## Open Research
 
