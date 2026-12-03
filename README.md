@@ -13,6 +13,12 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 - **AI for science** — How can we use AI to tackle science’s hardest open problems and make discoveries with lasting impact?
 - **Quantum reservoir computing** — On which tasks can quantum reservoirs outperform the best classical methods, and what properties of quantum dynamics could give them that advantage?
 
+## Conjectures and open problems resolved along the way
+
+[![Proofs in Passing — open the collection](https://raw.githubusercontent.com/eybmits/eybmits/proofs-in-passing/assets/proofs-in-passing.png)](https://github.com/eybmits/eybmits/tree/proofs-in-passing#readme)
+
+In [**Proofs in Passing**](https://github.com/eybmits/eybmits/tree/proofs-in-passing#readme), I collect answers to questions that came up in my research. Start with the [one-page proof for binary collisions modulo four](https://github.com/eybmits/eybmits/blob/proofs-in-passing/results/mod4-collisions/proof.pdf) or explore the [Hamming-bound preprint and its reproducible checks](https://github.com/eybmits/eybmits/tree/proofs-in-passing/results/hamming-bound-witnesses). The preprint is awaiting independent review.
+
 ## Open Research
 
 | Paper | Main insight | Venue / status |
@@ -28,13 +34,6 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 | [The Form of Dissipation Shapes What a Quantum Reservoir Remembers](https://arxiv.org/abs/2608.14181) | When qubits decay together, stronger dissipation can protect the states that carry memory and keep a record of past inputs alive for longer. | [Quantum](https://quantum-journal.org/) · under review |
 
 ✓ Accepted · 🏆 QGDD Best Paper Award
-
-## Conjectures and open problems resolved along the way
-
-| Conjecture or search problem | Result | Proof |
-|---|---|---|
-| [Small-modulus SIS · Chen et al., B.2 and B.4](https://eprint.iacr.org/2024/256.pdf) | A deterministic polynomial-time algorithm for binary collisions modulo four refutes both conjectures at linear width. | [Private repo](https://github.com/eybmits/mod4-collisions) |
-| [Finding a short codeword at the binary Hamming bound](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ITCS.2025.14) | Whenever a Hamming ball contains more vectors than syndromes, a quantum algorithm finds two vectors with the same syndrome in $2^{0.0855n+o(n)}$ time for code length $n$, using a classical table readable in superposition. | [Private preprint and checks](https://github.com/eybmits/hamming-bound-witnesses) · external review pending |
 
 ## Projects
 
