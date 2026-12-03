@@ -1,0 +1,35 @@
+[comparator_certificate]
+100000 equal intervals on [0,1/2].
+8627 direct, 22659 pivot/packing, 68714 logarithmic shortening.
+Minimum pivot volume slack 1.792726E-5, distance slack 9.715937E-9.
+Quantum exponent <= 0.0855; classical exponent <= 0.12825.
+Finite (fiber checks, dense shell parameter/matrix cases): (5974, 632)
+
+[check_pivot_witness]
+510 exact lexicographic initial segments.
+2397 verified witnesses and 6134 prefix/leaf counts.
+1078 cases with positive pivot and residual ranks, 935 of them strictly truncated, 690 strictly truncated with 2w<n.
+
+[comparator_witness]
+Lexicographic initial shell segments: 1023
+Capped Cartesian witness joins: 10935
+Full pivot-to-witness runs, runs with heavy fiber: (2270, 1844)
+
+[four_list_prefix]
+77 disjoint fixed-weight layer partitions; 2194 exact projected fibers with witnesses.
+
+[prefix_product_check]
+402 exact spheres/thresholds checked for coverage, disjointness, list sizes and Walsh products
+
+[selector_state_check]
+35 full-rank small code matrices passed exact branch amplitude and reconstruction checks
+
+[selected_state]
+{'collision': 65, 'state': 140} maximum numerical total variation 3.469446951953614e-16
+
+[check_occupancy]
+Random-kernel, radius and difference-set checks: 70
+Normalized nonlinear weights and simulated mixtures: 624
+
+[check_projection]
+Projection ensembles and affine probability checks: (62, 167)
