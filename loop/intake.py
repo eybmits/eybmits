@@ -35,6 +35,10 @@ SIGNALS = [
 REQUEST_GAP = 3.2
 
 
+class IntakeUnavailable(ValueError):
+    """The upstream service did not supply a usable daily pool."""
+
+
 def query_lanes(day):
     def window(start, end):
         return f"submittedDate:[{start:%Y%m%d}0000 TO {end:%Y%m%d}2359]"
@@ -75,10 +79,10 @@ def retrieve(url, cache, offline):
                 payload = response.read()
             root = ET.fromstring(payload)
             if root.tag != "{http://www.w3.org/2005/Atom}feed":
-                raise ValueError("expected an arXiv Atom feed")
+                raise IntakeUnavailable("expected an arXiv Atom feed")
             for node in root.findall("a:entry", ATOM):
                 if node.findtext("a:title", "", ATOM).strip().lower() == "error":
-                    raise ValueError(f"arXiv query failed: {node.findtext('a:summary', '', ATOM)}")
+                    raise IntakeUnavailable(f"arXiv query failed: {node.findtext('a:summary', '', ATOM)}")
             atomic_write(filename, payload)
             return root
         except HTTPError as exc:
@@ -125,14 +129,14 @@ def ordering(paper):
     return (-paper["reading_priority"], paper["id"])
 
 
-def main():
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--date", required=True, type=date.fromisoformat, help="Berlin run date (YYYY-MM-DD)")
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--cache", required=True, type=Path, help="reusable local Atom response directory")
     parser.add_argument("--include", action="append", default=[], help="additional arXiv ID for an independently spotted lead")
     parser.add_argument("--offline", action="store_true", help="replay cached Atom feeds only")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     args.cache.mkdir(parents=True, exist_ok=True)
     queries, records = [], {}
     lanes = list(query_lanes(args.date))
@@ -165,7 +169,7 @@ def main():
                         "returned": len(papers), "new_selections": selected})
     ranked = sorted(records.values(), key=ordering)
     if not 50 <= len(ranked) <= 100:
-        raise ValueError(f"only {len(ranked)} distinct records; inspect lane coverage before writing")
+        raise IntakeUnavailable(f"received {len(ranked)} distinct records; inspect lane coverage before writing")
     for rank, paper in enumerate(ranked, 1):
         paper["reading_rank"] = rank
     snapshot = {

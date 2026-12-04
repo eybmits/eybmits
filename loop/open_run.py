@@ -1,10 +1,14 @@
 """Prepare the current Berlin research slot. Run from a clean branch checkout."""
 
 import argparse
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
+from http.client import IncompleteRead
+import json
 from pathlib import Path
-import subprocess
 import sys
+from urllib.error import URLError
+from urllib.parse import urlsplit
+from xml.etree.ElementTree import ParseError
 from zoneinfo import ZoneInfo
 
 
@@ -21,11 +25,104 @@ def scheduled_slot(now):
     return day - timedelta(days=1), "2000"
 
 
+def nonblank(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def web_url(value):
+    if not nonblank(value) or any(c.isspace() for c in value):
+        return False
+    parsed = urlsplit(value)
+    return parsed.scheme in ("https", "http") and bool(parsed.hostname)
+
+
+def validate_focus(data):
+    for field in ("question", "source_location", "baseline", "consequence", "first_milestone",
+                  "independent_assessment", "checkpoint", "next_step"):
+        if not nonblank(data.get(field)):
+            raise ValueError(f"{field} must be a nonblank string")
+    if not web_url(data.get("passage")):
+        raise ValueError("passage must be a source URL")
+    checked = data.get("checked_on")
+    try:
+        valid_date = nonblank(checked) and date.fromisoformat(checked).isoformat() == checked
+    except ValueError:
+        valid_date = False
+    if not valid_date:
+        raise ValueError("checked_on must be an ISO date (YYYY-MM-DD)")
+    searches = data.get("searches")
+    if not isinstance(searches, list) or not searches or not all(nonblank(s) for s in searches):
+        raise ValueError("searches must list the searches actually conducted")
+    related = data.get("related_work")
+    if not isinstance(related, list) or not related:
+        raise ValueError("related_work must include at least one source with a finding")
+    for item in related:
+        if not isinstance(item, dict) or not web_url(item.get("url")) or not nonblank(item.get("finding")):
+            raise ValueError("each related_work entry needs a source URL and a nonblank finding")
+
+
+def load_focus():
+    focus = None
+    for path in sorted((LOOP / "problems").glob("*.json")):
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            if not isinstance(data, dict) or data.get("status") not in ("active", "review", "parked", "closed"):
+                raise ValueError("expected an object with status active, review, parked, or closed")
+            if data["status"] in ("parked", "closed"):
+                continue
+            validate_focus(data)
+        except (ValueError, OSError) as exc:
+            raise ValueError(f"{path}: {exc}") from exc
+        if focus is not None:
+            raise ValueError(f"multiple active/review problems: {focus[0]} and {path}")
+        focus = path, data
+    return focus
+
+
+def show_route(focus):
+    if focus is None:
+        print("Route: DISCOVER")
+        return
+    path, data = focus
+    print("Route:", "PROVE" if data["status"] == "active" else "REVIEW")
+    print(f"Focus record: {path}")
+    print(f"Checkpoint: {data['checkpoint']}")
+    print(f"Next step: {data['next_step']}")
+
+
+def earlier_pool(day):
+    for path in sorted((LOOP / "runs").glob("????-??-??/candidates.json"), reverse=True):
+        try:
+            snapshot_day = date.fromisoformat(path.parent.name)
+        except ValueError:
+            continue
+        if snapshot_day < day and path.is_file():
+            return path
+    return None
+
+
+def refresh_pool(day, pool, cache):
+    from intake import IntakeUnavailable, main as collect
+
+    try:
+        collect(["--date", day.isoformat(), "--cache", str(cache / day.isoformat()), "--output", str(pool)])
+    except (IntakeUnavailable, URLError, TimeoutError, ConnectionError, IncompleteRead, ParseError) as exc:
+        print(f"arXiv intake unavailable: {exc}", file=sys.stderr)
+        return False
+    return True
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--cache", type=Path, required=True, help="directory outside the checkout")
+    parser.add_argument("--cache", type=Path, help="directory outside the checkout")
     parser.add_argument("--at", type=datetime.fromisoformat, help="replay an ISO timestamp with UTC offset")
+    parser.add_argument("--check-focus", action="store_true", help="validate focus records and print the route only")
     args = parser.parse_args()
+    if args.check_focus:
+        show_route(load_focus())
+        return
+    if args.cache is None:
+        parser.error("--cache is required to open a slot")
     now = args.at or datetime.now(BERLIN)
     if now.utcoffset() is None:
         parser.error("--at requires an offset")
@@ -36,17 +133,24 @@ def main():
         print(f"Completed slot: {record}")
         return
 
+    focus = load_focus()
+    show_route(focus)
     pool = folder / "candidates.json"
-    if not pool.exists():
-        subprocess.run(
-            [sys.executable, str(LOOP / "intake.py"), "--date", day.isoformat(),
-             "--cache", str(args.cache / day.isoformat()), "--output", str(pool)],
-            check=True,
-        )
-    print(f"Candidate pool: {pool}")
-    print(f"Review or prepare shortlist: {folder / 'shortlist.json'}")
+    if not pool.exists() and not refresh_pool(day, pool, args.cache):
+        pool = earlier_pool(day)
+        if pool is not None:
+            print(f"Using earlier candidate pool from {pool.parent.name}.", file=sys.stderr)
+        elif focus is None:
+            print("No cached pool. Continue discovery from original conjectures and published problem lists.")
+    if pool is not None:
+        print(f"Candidate pool: {pool}")
+    if focus is None:
+        print(f"Review or prepare shortlist: {folder / 'shortlist.json'}")
     print(f"Write the final slot record once the research pass is finished: {record}")
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except ValueError as exc:
+        sys.exit(str(exc))

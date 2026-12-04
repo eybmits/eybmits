@@ -17,3 +17,5 @@ Lean checked nine declarations covering the discrete compatibility condition and
 ## Next session
 
 Revisit the second-ranked paper. A cross-chain increasing pair leaves two even chains, both of which can be paired internally. Without a cross pair, the two chains must be disjoint increasing blocks in skew order. Test the sharp minimum positive number of pair partitions and compare it with prior matching and equitable-coloring results before adding a separate result entry. [Bouvel, Fertin and Vialette, §5.2](https://arxiv.org/html/2612.05879v1#S5.SS2)
+
+The [subsequent problem selection](problem-selection.md) supersedes this initial next step and records the question chosen for sustained proof work.

@@ -1,0 +1,31 @@
+{
+  "status": "active",
+  "question": "For every tripartite graph drawn on a sphere with three boundary circles, with one vertex class per circle in its prescribed cyclic order, does the minimum weighted count of crossing edge pairs equal the minimum weighted count of crossing points? Each crossing pair contributes the product of its positive integer edge weights, once in the pair objective and once per crossing in the point objective.",
+  "passage": "https://arxiv.org/html/2612.05732v1#S6",
+  "source_location": "Gutowski, Jilg, Rutter and Wolff, Crossing Numbers in the Annulus Revisited, v1, §6 after Theorem 17 and the Open Problems paragraph. See also Theorems 2 and 4 and Appendix B. v1 was submitted on 3 December 2026.",
+  "checked_on": "2026-12-04",
+  "baseline": "Theorem 2 gives the equality on two boundary circles. On three circles Theorem 17 simplifies an unweighted matching drawing whose pairs have at most three crossings. Appendix B.3 gives drawings with larger multiplicities on which local moves fail. Theorem 4 already computes the minimum weighted number of crossing points in polynomial time on three circles. The authors explicitly leave the equality of the two minima open there.",
+  "consequence": "An affirmative answer transfers the polynomial-time algorithm in Theorem 4 to minimization of weighted crossing pairs for the entire three-boundary class. A certified strict separation would refute a published intermediate conjecture for the classical pair-crossing problem. Neither outcome by itself settles equality for unrestricted plane graphs.",
+  "searches": [
+    "Checked arXiv submission history and §6 plus Appendices B and C of version 1 for the exact question, its drawing model and solved adjacent cases.",
+    "Searched the paper title, authors and 'three holes pair crossing number', 'pair-of-pants crossing number equality counterexample', and 'pair crossing number equals crossing number solved'. Compared ordinary, odd, pair and local crossing objectives, prescribed orders, and the surface. The search located no resolution of this exact claim."
+  ],
+  "related_work": [
+    {
+      "url": "https://arxiv.org/html/2612.05732v1#S6",
+      "finding": "The authors give an explicit conjecture and isolate the failure of their own averaging approach. Lemma 18 supplies a tripod normal form preserving noncrossing pairs; the binary-shift normalization for the ordinary objective in Lemma 26 does not automatically transfer to the pair objective."
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.03322",
+      "finding": "Solé Pi bounds the ordinary plane crossing number in terms of the pair crossing number. That inequality allows a strict separation and does not give equality under three boundary orders."
+    },
+    {
+      "url": "https://doi.org/10.1006/jctb.2000.1978",
+      "finding": "Pach and Tóth compare drawing objectives in the plane. The target here is the explicitly constrained three-hole problem."
+    }
+  ],
+  "independent_assessment": "A second literature review checked the source version, quantifiers, two-hole theorem and limited three-hole untangling result. Both reviews found a documented open target with an algorithmic consequence. Main risk is confusing a failed local transformation with a separation of global optima.",
+  "first_milestone": "Seek a certified search domain for the pair objective on unweighted matchings. Starting with Lemma 18 and Observation 20, test whether compressing unused integer endpoint shifts at each hole can preserve every noncrossing pair. If it can, prove a size-dependent bound for that family; otherwise identify the first failed constraint. The milestone would enable comparisons with the exact ordinary optimum. The full weighted conjecture remains the success criterion.",
+  "checkpoint": "Reviewed working lemma for matchings with positive weights. At each hole replace distinct occupied integer shifts by their ordered ranks, starting at zero. Observation 20 implies that a noncrossing pair uses only raw differences 0 or ±1 at shared holes; the ranks preserve all those differences. Lemma 18(i) and pairwise dominance then give a pair-optimal tripod assignment in which shifts at H are below its number of incident edges. This supplies a finite, generally exponential reference search. The conjecture and the transfer to graphs with shared endpoints remain open in this investigation. Derivation in the dated problem-selection record.",
+  "next_step": "Use the bounded matching model to investigate a stronger normal form: does every unweighted matching admit a pair-optimal drawing with at most three crossings per edge pair, as required by Theorem 17? Compare the constrained optimum with the unrestricted finite reference on carefully chosen cyclic orders. A claimed separation needs a certificate over all relevant assignments, including a justification of normalization for the constrained problem. If examples agree, pursue a structural transformation rather than expanding the grid blindly."
+}
