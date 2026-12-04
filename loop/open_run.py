@@ -61,21 +61,41 @@ def validate_focus(data):
             raise ValueError("each related_work entry needs a source URL and a nonblank finding")
 
 
-def load_focus():
+def load_focus(day, *, park_previous=False):
     focus = None
+    older = []
     for path in sorted((LOOP / "problems").glob("*.json")):
         try:
             data = json.loads(path.read_text(encoding="utf-8"))
             if not isinstance(data, dict) or data.get("status") not in ("active", "review", "parked", "closed"):
                 raise ValueError("expected an object with status active, review, parked, or closed")
-            if data["status"] in ("parked", "closed"):
+            live = data["status"] in ("active", "review")
+            if live:
+                validate_focus(data)
+            # Legacy active records predate the separate admission date.
+            stamp = data.get("selected_on", data.get("checked_on") if live else None)
+            if stamp is None:
                 continue
-            validate_focus(data)
+            if not nonblank(stamp) or date.fromisoformat(stamp).isoformat() != stamp:
+                raise ValueError("selected_on must be an ISO date (YYYY-MM-DD)")
+            selected = date.fromisoformat(stamp)
+            if selected < day and live:
+                older.append((path, data, stamp))
+            if selected != day:
+                continue
         except (ValueError, OSError) as exc:
             raise ValueError(f"{path}: {exc}") from exc
         if focus is not None:
-            raise ValueError(f"multiple active/review problems: {focus[0]} and {path}")
+            raise ValueError(f"multiple selections for {day}: {focus[0]} and {path}")
         focus = path, data
+    if park_previous and older:
+        from intake import atomic_write
+
+        for path, data, stamp in older:
+            data.update(selected_on=stamp, parked_from=data["status"], status="parked",
+                        park_reason="The Berlin research day ended.")
+            atomic_write(path, (json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode())
+            print(f"Parked previous selection from {stamp}: {path}")
     return focus
 
 
@@ -84,6 +104,9 @@ def show_route(focus):
         print("Route: DISCOVER")
         return
     path, data = focus
+    if data["status"] in ("parked", "closed"):
+        print(f"Route: DONE\nToday's selection is {data['status']}: {path}")
+        return
     print("Route:", "PROVE" if data["status"] == "active" else "REVIEW")
     print(f"Focus record: {path}")
     print(f"Checkpoint: {data['checkpoint']}")
@@ -118,23 +141,29 @@ def main():
     parser.add_argument("--at", type=datetime.fromisoformat, help="replay an ISO timestamp with UTC offset")
     parser.add_argument("--check-focus", action="store_true", help="validate focus records and print the route only")
     args = parser.parse_args()
-    if args.check_focus:
-        show_route(load_focus())
-        return
-    if args.cache is None:
-        parser.error("--cache is required to open a slot")
     now = args.at or datetime.now(BERLIN)
     if now.utcoffset() is None:
         parser.error("--at requires an offset")
-    day, slot = scheduled_slot(now.astimezone(BERLIN))
+    local = now.astimezone(BERLIN)
+    if args.check_focus:
+        show_route(load_focus(local.date()))
+        return
+    if args.cache is None:
+        parser.error("--cache is required to open a slot")
+    day, slot = scheduled_slot(local)
+    if day != local.date():
+        print(f"Next research slot: {local.date()}/0800 Europe/Berlin")
+        return
     folder = LOOP / "runs" / day.isoformat()
     record = folder / f"{slot}.md"
     if record.exists():
         print(f"Completed slot: {record}")
         return
 
-    focus = load_focus()
+    focus = load_focus(day, park_previous=args.at is None)
     show_route(focus)
+    if focus and focus[1]["status"] in ("parked", "closed"):
+        return
     pool = folder / "candidates.json"
     if not pool.exists() and not refresh_pool(day, pool, args.cache):
         pool = earlier_pool(day)

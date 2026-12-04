@@ -1,5 +1,6 @@
 {
   "status": "active",
+  "selected_on": "2026-12-04",
   "question": "For every tripartite graph drawn on a sphere with three boundary circles, with one vertex class per circle in its prescribed cyclic order, does the minimum weighted count of crossing edge pairs equal the minimum weighted count of crossing points? Each crossing pair contributes the product of its positive integer edge weights, once in the pair objective and once per crossing in the point objective.",
   "passage": "https://arxiv.org/html/2612.05732v1#S6",
   "source_location": "Gutowski, Jilg, Rutter and Wolff, Crossing Numbers in the Annulus Revisited, v1, §6 after Theorem 17 and the Open Problems paragraph. See also Theorems 2 and 4 and Appendix B. v1 was submitted on 3 December 2026.",

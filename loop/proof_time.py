@@ -46,7 +46,8 @@ def update(slot, action, note):
         used = sum(elapsed(b["start"], b["end"]) for b in ledger["blocks"])
         start = ledger["started"]
         if action == "begin":
-            if scheduled_slot(now.astimezone(BERLIN)) != (date.fromisoformat(day), label):
+            local = now.astimezone(BERLIN)
+            if local.date() != date.fromisoformat(day) or scheduled_slot(local) != (local.date(), label):
                 raise ValueError("begin work in the current scheduled slot")
             if (folder / f"{label}.md").exists() or used >= BUDGET_SECONDS:
                 raise ValueError("this slot is already complete or its time budget is spent")
@@ -57,8 +58,9 @@ def update(slot, action, note):
                     raise ValueError(f"another block is open in {other}; stop it or discard an interrupted block")
             if ledger["blocks"] and elapsed(ledger["blocks"][-1]["end"], stamp) < 0:
                 raise ValueError("clock precedes the last confirmed block")
-            focus = load_focus()
-            if not focus or ledger.get("problem", focus[0].stem) != focus[0].stem:
+            focus = load_focus(local.date())
+            if (not focus or focus[1]["status"] not in ("active", "review")
+                    or ledger.get("problem", focus[0].stem) != focus[0].stem):
                 raise ValueError("a block must belong to the same admitted problem in PROVE or REVIEW")
             ledger.update(problem=focus[0].stem, started=stamp)
         elif action in ("stop", "discard"):
