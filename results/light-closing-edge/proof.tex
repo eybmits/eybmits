@@ -1,0 +1,142 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,mathtools,amssymb,amsthm,booktabs,tabularx}
+\usepackage[margin=26mm,top=24mm,bottom=23mm,headheight=14pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{213A48}\definecolor{link}{HTML}{215C82}\definecolor{soft}{HTML}{64717A}
+\usepackage[pdfencoding=auto,colorlinks=true,urlcolor=link,linkcolor=link,citecolor=link,
+ pdftitle={Pair crossings with a single closing edge on a three-holed sphere}]{hyperref}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\footnotesize\color{soft}Proofs in Passing}\fancyhead[R]{\footnotesize\color{soft}4 December 2026}
+\fancyfoot[C]{\footnotesize\color{soft}\thepage}
+\setlength{\parindent}{1.2em}\setcounter{secnumdepth}{0}
+\newcommand{\theolink}[2]{\href{https://arxiv.org/html/2612.05732v1\#Thmtheorem#1}{#2}}
+\newcommand{\twotube}{\href{https://github.com/eybmits/eybmits/blob/eacfc29f51f1137f7b3669c9ffc93a0fa2fc8890/results/two-tube-crossings/proof.pdf}{two-tube theorem}}
+\newcommand{\release}{\href{https://github.com/eybmits/eybmits/tree/proofs-in-passing/results/light-closing-edge}{release files}}
+\newcommand{\Z}{\mathbb Z}\newcommand{\R}{\mathbb R}\newcommand{\ind}[1]{\mathbf 1_{\{#1\}}}
+\DeclareMathOperator{\pcr}{pcr}\DeclareMathOperator{\cross}{cr}\DeclareMathOperator{\dist}{dist}
+\newcommand{\gmx}{g_{\mathrm{mix}}}\newcommand{\gb}{\Delta_{\mathrm{base}}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries\color{ink}Pair crossings with a single closing edge\par}
+\vspace{2pt}{\LARGE\bfseries\color{ink}on a three-holed sphere\par}
+\end{center}
+\vspace{5pt}
+\noindent Let $U,V,W$ be the boundary circles of a sphere with three open disks removed. On each circle the vertices have a prescribed cyclic order, read with the removed disk on the right. Consider a matching consisting of nonempty families $A$ from $U$ to $V$ and $C$ from $W$ to $U$, and a single edge $b$ from $V$ to $W$. Write $w_i\in\Z_{>0}$ for the old edge weights and $w_b=\lambda\in\Z_{>0}$. Edges are simple proper arcs in general position. The weighted \emph{pair} cost charges $w_iw_j$ once if $i,j$ cross. The weighted \emph{point} cost charges that amount per intersection. Write $\pcr$ and $\cross$ for their minima over all drawings.
+
+Call an $A$--$C$ pair \emph{mixed}. Let $M$ be the least mixed pair cost. Filling the unused remote hole for each color separately gives weighted annulus optima $A_A,A_C$. The \twotube{} gives the deletion optimum $F=A_A+A_C+M$ when $b$ is absent. Any such drawing can be extended by $b$ in general position. Define $T(\lambda)$ to be the minimum full pair cost subject to mixed pair cost $M$.
+
+\medskip\noindent\textbf{Theorem.} \emph{Every matching drawing of mixed pair cost $M$ admits a simple drawing with mixed cost $M$ and point cost at most the initial pair cost. In particular $T(\lambda)$ also equals the minimum point cost under this condition. It is computable using $O(m)$ pairs of minimum-cut instances, each with $O(m)$ vertices and $O(m^2)$ arcs, for $m$ old edges.}
+
+\medskip\noindent\textbf{Unrestricted certificate.} Put $\gmx=\gcd\{w_aw_c:a\in A,\ c\in C\}$. If $T(\lambda)\le F+\gmx$, then
+\begin{equation}\label{eq:certificate}
+                  \pcr=\cross=T(\lambda).
+\end{equation}
+Indeed, in every drawing the two monochromatic costs are at least their annulus optima by \theolink{2}{Theorem 2} of Gutowski, Jilg, Rutter and Wolff. Any mixed cost above $M$ is at least $M+\gmx$. Thus all drawings outside the constraint cost at least $F+\gmx$. More generally any feasible \emph{point} upper bound $D\le F+\gmx$ certifies $\pcr=\cross$. A strict separation would force $\pcr<D$ and hence force mixed cost $M$ in a pair optimum, contradicting the theorem. For example, the optimum $K$ with $b$ clean of all crossings is an ordinary upper bound independent of $\lambda$. Thus $K\le F+\gmx$ certifies equality for every positive $\lambda$.
+
+For example, write $W_0=\sum_{i\in A\cup C}w_i$. Adding $b$ to a deletion-optimal drawing increases its pair cost by at most $\lambda W_0$. That drawing has mixed cost $M$, so $T(\lambda)\le F+\lambda W_0$. Every weight with $\lambda W_0\le\gmx$ satisfies \eqref{eq:certificate}. The unrestricted three-hole question is posed in the \href{https://arxiv.org/html/2612.05732v1\#S6}{source paper, \S6}.
+
+\newpage
+\section{A mixed optimum has a clean spoke}
+Call an old edge a \emph{clean spoke} if it avoids all old edges of the other color. By \theolink{18}{Lemma 18} of the source, passing to an Archimedean tripod drawing preserves originally disjoint pairs, so a drawing with mixed cost $M$ still attains $M$. Choose a starting gap at $U$. In the tripod model each endpoint has an integer shift $z_i$ counting signed turns across its radial cut. In the collar at $U$, \theolink{20}{Observation 20} gives the multiplicity
+\begin{equation}\label{eq:mixed}
+                \#(a\cap c)=\big|z_a-z_c-\ind{c<a}\big|,
+                     \qquad a\in A,\ c\in C,
+\end{equation}
+where $<$ is the linear order from the gap. These mixed edges meet only in this collar.
+
+Put $L=\sum_{a\in A}w_a$. Read clockwise, replacing each $a$ by an interval of its weight with sign $+1$ for even $z_a$ and $-1$ for odd $z_a$. Each $c$ is a demand at the preceding $A$ mass $t_c$ on the circle $\R/L\Z$ with shorter-arc distance $d_L$. The two-tube formula gives $M=\min_r\sum_c w_c d_L(t_c,r)$. On $[0,L]$ let $S(t)$ be the signed prefix mass and $X(t)=2S(t)-S(L)$. For even $z_c$, \eqref{eq:mixed} forces crossings with odd prefix units and even suffix units of combined mass $(L-X(t_c))/2$. Odd $z_c$ exchanges those groups. The crossing load of $c$, in units of $A$ weight, is therefore at least $(L-|X(t_c)|)/2$.
+
+Extend $X$ by $X(t+L)=-X(t)$. It is continuous, $2$-Lipschitz and has a zero $s$. Then $|X(t)|\le 2d_L(t,s)$ and, for $r=s+L/2$, the identity $d_L(t,r)+d_L(t,s)=L/2$ gives
+\[
+        \operatorname{load}(c)\ \ge\ (L-|X(t_c)|)/2\ \ge\ d_L(t_c,r).
+\]
+All weights are positive. At the mixed optimum both inequalities are equalities for every demand, $r$ is a minimizing median, and precisely the parity mismatches cross. If a demand occurs at $r$, it has zero load. Otherwise there is no demand at $s$ either. In fact the right derivative minus the left derivative of the median objective at $r$ is twice the demand mass at $r$ minus twice the demand mass at $s$, and is nonnegative at a minimum.
+
+Read now from $s$ to $s+L$. Signs of red units ($A$) and blue demands ($C$) wrapping through the old gap change sign. A red unit is compatible with a blue demand if it has the same sign before that demand and the opposite sign after it. This rule is preserved by the cut. If $s$ splits a red interval, its two pieces now have opposite signs at the two ends of the line and remain compatible with exactly the same demands. The total new red sign integral is zero since $X$ vanishes at both ends.
+
+Each early demand $0<t<L/2$ saturates $|X(s+t)|=2t$. All red units up to the last early demand thus share one sign $p$, also the sign of every early demand. Likewise red units from the first late demand $L/2<t<L$ to the end share one sign $q$ and each late demand has sign $-q$. With only one occupied half, an initial or final red unit respectively fits every demand. With both halves occupied and $p=-q$, an initial red unit fits all. If $p=q$, zero total signed mass supplies a unit of sign $-p$ between the last early and the first late demand. It follows all early demands and precedes all late ones, so fits all. The whole corresponding red edge is clean, including when we located it through a split piece.
+
+\newpage
+\section{Two systems of intervals}
+Start from a tripod drawing of mixed cost $M$ with a clean $A$ spoke. Move the foot at $U$ immediately before that spoke. Equation~\eqref{eq:mixed} makes all central $C$ shifts equal. Translate them to zero by shifting every incidence at $U$ equally. Call $C$ the coherent color. At $V$ and $W$ put $b$ first, translating its shifts to $0$ and $-1$, respectively. These common translations preserve crossing counts. For a flexible $A$ endpoint $i$, let $h_i$ be the preceding coherent weight and $H$ its total. Central shift $q_i=0$ costs $h_i$ per unit of $w_i$, and $q_i=1$ costs $H-h_i$. Every other shift costs $H$. Since $M$ is the least possible mixed cost, each $q_i$ minimizes its own contribution and hence belongs to
+\begin{equation}\label{eq:win}
+ S_i=\begin{cases}\{0\},&2h_i<H,\\ \{0,1\},&2h_i=H,\\ \{1\},&2h_i>H.\end{cases}
+\end{equation}
+For a clean $C$ spoke take it first at $U$ and set all central $A$ shifts to zero. Now $q_i=z_i+1$ for flexible $C$ endpoints. A preceding $A$ prefers $q_i=1$ and a later $A$ prefers $q_i=0$, so \eqref{eq:win} holds with colors exchanged. In both cases set $S_i=\{0\}$ and $q_i=0$ on the coherent side. Any choices $q_i\in S_i$ give the same mixed cost $M$, with each mixed pair meeting at most once.
+
+Consider one color separately. Let $\sigma_i=q_i+z_i^{\rm far}$, where $z_i^{\rm far}$ is the shift at its remote cuff. Number its ends by their $U$ order. For $i<j$ write $a_{ij}=1-\ind{j<i\text{ remotely}}$. Filling the third hole gives the signed annulus count $\sigma_j-\sigma_i-a_{ij}$ by \href{https://arxiv.org/html/2612.05732v1\#A3.E13}{equation (13)} in the source. A common shift of one color cancels in this difference. Thus a nonzero signed count forces an original crossing. Our choices of the remote feet give $\#(b\cap i)=|z_i^{\rm far}|$. In particular $\sigma_i\notin S_i$ also forces an original crossing. The sum of the corresponding pair charges in the two colors, plus $M$, lower-bounds the initial pair cost.
+
+\paragraph{Lifting the scalar potentials.} Conversely, for any integer potentials $\sigma_i$, take $q_i$ to be the nearest element of $S_i$ and put $z_i^{\rm far}=\sigma_i-q_i$. Use the above central shifts, including the $-1$ correction on a flexible $C$ side. Then the multiplicity with $b$ is $\dist(\sigma_i,S_i)$. For an ordinary pair on that side put
+\[
+  u=q_j-q_i,\qquad v=(\sigma_j-q_j)-(\sigma_i-q_i)+\ind{j<i\text{ remotely}}.
+\]
+Observation~20 gives the smaller of $|u|+|v-1|$ and $|u-1|+|v|$, equivalently $\max\{|u+v-1|,|u-v|-1\}$ for integer $u,v$. For $u=0,1$ this equals $|u+v-1|$. Because the intervals in \eqref{eq:win} have ordered ends, the only other possibility is $u=-1$, with both intervals free, $\sigma_i\ge1$ and $\sigma_j\le0$. Then $u+v-1=\sigma_j-\sigma_i-a_{ij}\le-1$, hence $v\le1$ and $|u-v|-1=|v+1|-1\le2-v=|u+v-1|$. Thus the lifted multiplicity is always $|\sigma_j-\sigma_i-a_{ij}|$. The two remote shifts of $b$ are already fixed, so these two scalar choices assemble into one tripod drawing.
+
+\newpage
+\section{Normalizing an assignment with interval targets}
+We extend the shift-pivot argument of the source (\theolink{13}{Lemmas 13}--\theolink{14}{14}). On a finite index set, prescribe for each ordered pair of distinct indices the nonempty integer interval $J_{ij}=[-B_{ji},B_{ij}]\cap\Z$. Assume the directed upper endpoints satisfy
+\begin{equation}\label{eq:triangle}
+                    B_{ix}\le B_{if}+B_{fx}+1
+                    \quad\text{for all distinct }i,f,x.
+\end{equation}
+For integer potentials write $D_{ij}=\dist(\sigma_j-\sigma_i,J_{ij})=D_{ji}$. Give the indices positive weights $w_i$ and set $P=\sum_{i<j} w_iw_j\ind{D_{ij}>0}$, using any fixed enumeration. We show that every assignment can be changed to one with no larger $P$ and all $D_{ij}\le1$.
+
+\paragraph{Why the wing intervals qualify.} Add an auxiliary index $v$ of weight $\lambda$ to each color separately. Use the ordinary singleton target $a_{ij}$ for $i<j$ and use $J_{vi}=S_i$. Subtracting $\sigma_v$ from the entire side lets us take $\sigma_v=0$ when lifting. To verify \eqref{eq:triangle}, place a virtual edge first at the remote cuff and vary its $U$ end over all gaps of the consecutive free block, including its two ends. With an empty block use its switch gap, or the final gap when all windows are $\{0\}$. For a fixed placement the ordinary singleton target is
+\[
+ b_{ij}=\ind{i<j\text{ at }U}+\ind{i<j\text{ remotely}}-1.
+\]
+This is skew-symmetric. In either strict order $i<x$ implies $i<f$ or $f<x$, so $b_{ix}\le b_{if}+b_{fx}+1$. On varying the placement, the upper endpoint $B_{ij}$ is the maximum of $b_{ij}$ and $-B_{ji}$ is its minimum. For example, an old endpoint preceding the virtual one at $U$ wants potential $0$ relative to it, and one following it wants $1$. Taking coordinatewise maxima preserves \eqref{eq:triangle}. A single placement can impose extra constraints at tied endpoints.
+
+\paragraph{Decrease of the maximum.} Let $k=\max D_{ij}\ge2$, and put $p=k-1$. Pick a pivot $e$ with a partner $f$ at distance $k$. Move every such partner by $p$ towards its target interval relative to $e$. All these moves have the same direction. Indeed if $\sigma_e-\sigma_f=k+B_{fe}$ and $\sigma_g-\sigma_e=k+B_{eg}$, then $\sigma_g-\sigma_f\ge 2k+B_{fg}-1>k+B_{fg}$ by \eqref{eq:triangle}. This contradicts maximality.
+
+Consider an upper-tight pair $e,f$. Translate to $\sigma_e=0$, $\sigma_f=k+\beta$, where $\beta=B_{ef}$. For a third index $x$ put $y=\sigma_x$, $J_{ex}=[c,d]$, and $J_{fx}=[g,h]$. If $x$ is unmoved, $D_{ex}\le p$ and $D_{fx}\le k$. After moving $f$ down by $p$, its difference to $x$ is $y-\beta-1$. We have
+\[
+ y-\beta-1\le d+p-\beta-1\le h+p,\qquad
+ y-\beta-1\ge g-1\ge g-p.
+\]
+The upper bound uses $d\le\beta+h+1$ from \eqref{eq:triangle}. Thus $D'_{fx}\le p$. Negating all potentials and intervals proves the lower-tight case, since \eqref{eq:triangle} persists on reversing the indices. Pairs with two moved ends keep their differences. Every pivot--partner distance drops to one. Hence the pair $(k,\#\{ij:D_{ij}=k\})$ strictly decreases lexicographically.
+
+\newpage
+\section{Choosing the pivot and computing the value}
+For every active pivot $e$ let $\Delta_e$ be the change of $P$. In $\sum_e w_e\Delta_e$, group together the moves for each maximum pair $\{e,f\}$ and third index $x$. The resulting coefficient $w_e w_f w_x$ multiplies the sum of two indicator changes, for $(f,x)$ under pivot $e$ and for $(e,x)$ under pivot $f$. A pair with both ends moved contributes zero, as does the pivot--partner pair. Every nonzero change is counted once, since it has exactly one moved end.
+
+Suppose the first indicator increases. Originally $D_{fx}=0$, and $x$ is not another maximum partner of $e$, so $D_{ex}\le p$. Use the upper-tight notation of the previous page, reflecting if necessary. Since $y\ge k+\beta+g$ and \eqref{eq:triangle} in reverse index order gives $c\le\beta+g+1$, under the reciprocal pivot we have
+\begin{equation}\label{eq:return}
+                       c\le y-p\le d.
+\end{equation}
+The upper bound follows from $D_{ex}\le p$. Equation~\eqref{eq:return} shows that $(e,x)$ becomes protected, meaning distance zero. It had positive distance before the move. Otherwise both $D_{fx}$ and $D_{ex}$ were initially zero, and applying precisely the same implication with $e,f$ exchanged shows that $(f,x)$ stays protected, contradicting its increase. This also covers $k=2$. Thus each increase has a reciprocal decrease with the identical triple weight. Symmetry gives the same conclusion for an increase of the second indicator. Each grouped sum is nonpositive. Some active pivot has $\Delta_e\le0$, and the lexicographic descent terminates with $k\le1$.
+
+\paragraph{Value of the constrained problem.} For each possible coherent color and starting gap at $U$, compute $\sum_{i\text{ flexible}}w_i\min(h_i,H-h_i)$. Keep the choices where this is $M$. A clean spoke gives at least one such choice for each minimizing drawing. Conversely, every retained choice is feasible by the lift. For each of its two sides minimize
+\begin{equation}\label{eq:energy}
+   \sum_{i<j} w_iw_j |\sigma_j-\sigma_i-a_{ij}|
+       +\lambda\sum_i w_i\,\dist(\sigma_i,S_i).
+\end{equation}
+The weighted indicator cost bounds the weighted distance cost from below. The pivot gives an indicator minimizer with every distance at most one, so the two minima coincide. Applying the lift on both sides proves the theorem. The smallest sum of the two values in \eqref{eq:energy} plus $M$ over retained choices is $T(\lambda)$.
+
+In a simple optimum all unary distances are at most one, so $\sigma_i\in\{-1,0,1,2\}$ after normalizing $\sigma_v=0$. Encode each label by the three nested thresholds $P_i(t)=\ind{\sigma_i\ge t}$, $t=0,1,2$. Extend them by constants $1$ below and $0$ above this range. Each absolute difference in \eqref{eq:energy} is $\sum_{t=-1}^3 |P_j(t)-P_i(t-a_{ij})|$. The term $t=3$ can contribute when $a_{ij}=1$. Unary distances count threshold disagreements below the lower or above the upper allowed label. Standard source and sink arcs encode these costs, and dominating capacities enforce nesting. This ordered-label construction gives the claimed graph sizes with polynomial-bit capacities. See \href{https://doi.org/10.1109/TPAMI.2003.1233908}{Ishikawa (2003)} for convex graph cuts.
+
+\newpage
+\section{Deletion gaps, shared vertices and an intermediate weight}
+The mixed gap $\gmx$ in \eqref{eq:certificate} only detects a departure from the minimum $A$--$C$ cost. A separate deletion gap gives an exact slope at small weights. Let $\ell$ be the least total old weight crossing $b$ among drawings whose deletion has pair cost $F$. Let $\gb>0$ lower-bound every positive excess of an old pair cost over $F$. One choice is the gcd of \emph{all} products of distinct old edge weights. If $\lambda\ell\le\gb$ then
+\[
+                        \pcr=\cross=F+\lambda\ell.
+\]
+Indeed a drawing realizing $(F,\ell)$ has mixed cost $M$, so the theorem supplies a simple drawing of no greater cost. Other drawings either pay at least $F+\lambda\ell$ with base cost $F$, or pay at least $F+\gb$ already on deletion. By comparison, the mixed-gap test permits a minimizing drawing to increase the monochromatic part of its base cost.
+
+\paragraph{Shared vertices at small weight.} Split each vertex into a consecutive block with one endpoint per incidence. Splitting in the local order in a small crossing-free half-disk preserves every interior crossing. Conversely a disjoint fan merges each block of any compatible refinement. Thus each unrestricted minimum equals the minimum of its matching counterparts over compatible refinements. The numbers $W_0$ and $\gmx$ depend only on weights and colors. If $\lambda W_0\le\gmx$, equality holds for each refinement by page~1, hence also for the original graph. The algorithm above takes the matching orders as input.
+
+\paragraph{Example.} The old weights in subscript order are $(6,5,4,7,1,6)$ for $a_0,\ldots,a_5$ and $(100,100)$ for $c_0,c_1$. Set $\lambda=22$ and prescribe the orders
+\[
+\begin{array}{c@{\quad}l}
+ U&(a_0,a_4,a_5,c_1,a_2,a_3,a_1,c_0),\\
+ V&(a_4,b,a_2,a_5,a_3,a_0,a_1),\\
+ W&(c_0,b,c_1).
+\end{array}
+\]
+Here $M=1300$, $F=1381$, and $\gmx=100$. The two cut computations per choice give $T(22)=1475<1481$, proving unrestricted equality. For an attaining drawing take $a_2$ first at $U$, the $C$ shifts zero, and $b$ first at both remote cuffs. In the resulting $A$ order $(a_2,a_3,a_1,a_0,a_4,a_5)$ the first three windows are $\{0\}$ and the last three are $\{0,1\}$. Use potentials $(-1,0,0,0,1,0)$ and clamp as above. The singleton crosses weight $4$ and the deletion costs $1387$, giving $1387+22\cdot4=1475$.
+
+Keeping the base at $1381$ requires load at least $5$, hence costs at least $1491$. This load can be recovered by scaling all base terms by $1+W_0$ and giving the singleton unit weight, then taking quotient and remainder. Constraining $b$ to have no crossings costs $1479$, the annulus optimum after cutting along $b$ and merging its two cuffs. Conversely the annulus drawing glues back along the unused seam. Forcing one common virtual switch throughout each tied block gives $1483$ over the admissible choices. In particular balanced windows affect this example's answer.
+
+\smallskip\noindent\small The \release{} include the input and replay code. Lean 4.35.0 with \texttt{Std} checks the \href{https://github.com/eybmits/eybmits/blob/proofs-in-passing/results/light-closing-edge/lean/Clamp.lean}{clamp identity} and the \href{https://github.com/eybmits/eybmits/blob/proofs-in-passing/results/light-closing-edge/lean/IntervalPivot.lean}{local pivot arithmetic}, including the paired indicator inequality. The global averaging, clean-spoke argument and topological lift are proved above. The underlying tripod formulas appear in G.~Gutowski, D.~Jilg, I.~Rutter and A.~Wolff, \href{https://arxiv.org/abs/2612.05732v1}{\emph{Crossing Numbers in the Annulus Revisited}}, arXiv:2612.05732v1 (2026).
+\end{document}

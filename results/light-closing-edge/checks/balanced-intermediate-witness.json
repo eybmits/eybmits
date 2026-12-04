@@ -1,0 +1,103 @@
+{
+  "orders": [
+    [
+      "a0",
+      "a4",
+      "a5",
+      "c1",
+      "a2",
+      "a3",
+      "a1",
+      "c0"
+    ],
+    [
+      "a4",
+      "b",
+      "a2",
+      "a5",
+      "a3",
+      "a0",
+      "a1"
+    ],
+    [
+      "c0",
+      "b",
+      "c1"
+    ]
+  ],
+  "weights": {
+    "a0": 6,
+    "a1": 5,
+    "a2": 4,
+    "a3": 7,
+    "a4": 1,
+    "a5": 6,
+    "c0": 100,
+    "c1": 100,
+    "b": 22
+  },
+  "evaluation": {
+    "branch": {
+      "cost": 1475,
+      "mixed": 1300,
+      "coherent": [
+        "c0",
+        "c1"
+      ],
+      "flexible": [
+        "a2",
+        "a3",
+        "a1",
+        "a0",
+        "a4",
+        "a5"
+      ],
+      "first": "a2",
+      "windows": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "co_sigma": [
+        0,
+        0
+      ],
+      "flex_sigma": [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "base": 1381,
+    "old_optimum_singleton_load": 5,
+    "lex_extension": 1491,
+    "mixed_gap_threshold": 1481,
+    "certified": true,
+    "clean": 1479,
+    "single_switch": 1483
+  }
+}
