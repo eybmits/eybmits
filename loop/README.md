@@ -31,6 +31,20 @@ Admit **one** question by saving `problems/<slug>.json` with `status` set to `ac
 
 ## Pursue one selected question
 
+Each scheduled slot with an admitted problem has **60 minutes of active proof and verification work**. This includes a question admitted partway through discovery. Start timing after selection and paper intake, immediately before working on the question. A PROVE-to-REVIEW transition uses the same hour. Parallel work counts once in elapsed time. Each new scheduled slot has its own hour.
+
+Use the slot ID printed by the starter for every block. For example, from the checkout:
+
+```sh
+python3 -B loop/proof_time.py 2026-12-04/1400 begin
+python3 -B loop/proof_time.py 2026-12-04/1400 status
+python3 -B loop/proof_time.py 2026-12-04/1400 stop "Derived both endpoint-order cases; see the working derivation."
+```
+
+The timer gives a UTC deadline and stores evidence for completed blocks in `runs/YYYY-MM-DD/HHMM-time.json`. Work to the deadline on substantive proof attempts, counterexamples or independent checks. Save and time-stamp checkpoints as you go, then begin the next block with the remaining allowance. Stop before a break, unrelated task or known wait. After a crash or unattended gap, use `discard "reason"` on the uncertain open block and resume from confirmed time. Recover the ledger on same-slot retries. Exclude idle time and publication administration.
+
+At 60 minutes stop focused work, record the mathematical checkpoint and run `python3 -B loop/proof_time.py SLOT check` to validate the completed hour. Report actual time, including any overrun. Close early on an independently verified solution or when a concrete blocker prevents productive work; give the result or blocker and the actual minutes. A promising lemma is a checkpoint. Preserve the active question for the next slot when the conjecture remains open. Commit the ledger with the slot record.
+
 Treat the time slots as checkpoints in the same investigation. Plan several substantial blocks around the actual obstacle. Start with the definitions and strongest available theorem. Carry a promising argument through to a proved lemma, a precisely located gap or a counterexample to the approach. Then challenge it from another direction. An experiment should distinguish hypotheses, test a reduction or produce an independently checkable witness. Tie the scale of a computation to the decision its result will change.
 
 While a productive next step exists and the session can continue, take it. Record the exact statement reached, attempted ideas, mathematical obstruction, evidence files and next executable step in the problem record and slot log. Preserve reusable derivations and scripts alongside the checkpoint so another session can reproduce them. Resume the same question at the next slot, across days if necessary. After two or three substantial blocks, review whether the work has narrowed the gap. Extend the work while there is a specific route to advance it. Change approach when the evidence warrants it. Park the problem with a concrete reason and reopening condition if the approaches are exhausted or new literature settles it. A narrower objective with a different scientific payoff goes through problem selection again.

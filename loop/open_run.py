@@ -146,6 +146,8 @@ def main():
         print(f"Candidate pool: {pool}")
     if focus is None:
         print(f"Review or prepare shortlist: {folder / 'shortlist.json'}")
+    else:
+        print(f"Focused work budget: 60 minutes. Inspect with: python3 -B loop/proof_time.py {day}/{slot} status")
     print(f"Write the final slot record once the research pass is finished: {record}")
 
 
