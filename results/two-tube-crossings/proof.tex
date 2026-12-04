@@ -1,0 +1,105 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,mathtools,amssymb,amsthm}
+\usepackage[a4paper,margin=27mm,top=25mm,bottom=23mm,headheight=14pt]{geometry}
+\usepackage{xcolor,tikz,fancyhdr}
+\definecolor{ink}{HTML}{213A48}
+\definecolor{rededge}{HTML}{A33F32}
+\definecolor{blueedge}{HTML}{215C82}
+\definecolor{soft}{HTML}{677078}
+\usepackage[pdfencoding=auto,colorlinks=true,urlcolor=blueedge,linkcolor=blueedge,citecolor=blueedge,
+  pdftitle={Pair crossings on a three-holed sphere with one empty edge class}]{hyperref}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\footnotesize\color{soft}Proofs in Passing}
+\fancyhead[R]{\footnotesize\color{soft}4 December 2026}
+\fancyfoot[C]{\footnotesize\color{soft}\thepage}
+\setlength{\parindent}{1.2em}
+\setcounter{secnumdepth}{0}
+\DeclareMathOperator{\pcr}{pcr}\DeclareMathOperator{\cross}{cr}
+\newcommand{\GG}{\href{https://arxiv.org/html/2612.05732v1}{Gutowski--Jilg--Rutter--Wolff}}
+\newcommand{\appB}{\href{https://arxiv.org/html/2612.05732v1\#A2.SS1}{Appendix B.1}}
+\newcommand{\thmann}{\href{https://arxiv.org/html/2612.05732v1\#Thmtheorem2}{Theorem 2}}
+\newcommand{\ind}{\mathbf 1}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries\color{ink} Pair crossings on a three-holed sphere\par}
+\vspace{2pt}
+{\LARGE\bfseries\color{ink} with one empty edge class\par}
+\end{center}
+\vspace{6pt}
+\noindent Let $P$ be an oriented sphere with the interiors of three disjoint disks removed. Vertices lie on its boundary circles in prescribed cyclic orders, each read with the removed disk on the right. Edges are simple arcs between distinct boundary circles. Their interiors meet only in proper crossings, with no triple crossings. Edge $e$ has positive integer weight $w_e$. Two crossing edges $e,f$ contribute $w_e w_f$ once to the \emph{pair} count and once per intersection to the \emph{point} count. Write $\pcr(G)$ and $\cross(G)$ for their respective minima. A shared endpoint contributes to neither count.
+
+\medskip\noindent\textbf{Theorem.} \emph{If there is a boundary circle $H$ on which every edge has an endpoint, then $\pcr(G)=\cross(G)$. For a matching, the common value is the sum of two annulus crossing numbers and a weighted circular median cost. For graphs with shared vertices it is the minimum of the same expression over compatible refinements of the vertex orders.}
+
+\medskip\noindent This settles the case of one missing boundary pair in the three-hole conjecture of \GG, \href{https://arxiv.org/html/2612.05732v1\#S6}{\S6}. Label the remaining circles so that the two edge classes at $H$ are red (outgoing) and blue (incoming) in the cyclic tripod labelling of their \appB. For a matching let $A_R$ be the weighted annulus crossing number obtained by deleting the blue edges and filling the blue remote hole. Define $A_B$ symmetrically. This intrinsic convention fixes both boundary orders of each annulus.
+
+Put $L=\sum_{a\text{ red}}w_a$. From any gap on $H$, read clockwise, adding $w_a$ at each red endpoint. Mark each blue endpoint $c$ at the accumulated red weight $t_c$ modulo $L$. For $L>0$, write $d_L$ for shorter-arc distance on $\mathbb R/L\mathbb Z$. With both colors present the formula is
+\begin{equation}\label{eq:result}
+ \boxed{\displaystyle \pcr(G)=\cross(G)=A_R+A_B+
+  \min_{r\in\mathbb R/L\mathbb Z}\ \sum_{c\text{ blue}}w_c\,d_L(t_c,r).}
+\end{equation}
+Moving the initial gap translates all circular coordinates together. With one color, filling the unused hole gives the annulus lower bound. Conversely, remove a small disk disjoint from an optimal annulus drawing to recover $P$ with that cost. With no edges both minima are zero. Isolated vertices can be placed in their prescribed boundary gaps.
+
+\begin{center}
+\begin{tikzpicture}[x=1.28cm,y=0.70cm,font=\footnotesize]
+  \draw[rededge, line width=1.3pt] (0,0)--(6,0);
+  \foreach \x in {0,2,3,6}{\draw[rededge] (\x,-.12)--(\x,.12);}
+  \node[below,text=rededge] at (1,-.12) {$2$};
+  \node[below,text=rededge] at (2.5,-.12) {$1$};
+  \node[below,text=rededge] at (4.5,-.12) {$3$};
+  \foreach \x/\lab in {2/1,3/3,6/1}{\fill[blueedge] (\x,0) circle (2.4pt);
+     \node[above,text=blueedge] at (\x,.08) {$\lab$};}
+  \node[anchor=east,text=soft] at (-.3,.52) {blue weight};
+  \node[anchor=east,text=soft] at (-.3,-.48) {red weight};
+\end{tikzpicture}
+\end{center}
+\noindent\small The red intervals form a circle of length $6$ when the two ends are identified. The blue demands lie at $2,3,0$. Choosing $r=3$ gives mixed cost $1+0+3=4$. The other two demand positions give $5$ and $11$.\normalsize
+
+\newpage
+\section{A lower bound for every matching drawing}
+Delete one color from an arbitrary drawing and fill its remote hole. By the annulus equality (\GG, \thmann), same-color crossing pairs cost at least $A_R$ and $A_B$ in their respective classes. It remains to bound the mixed pairs. Pass to the tripod drawing of \appB, \href{https://arxiv.org/html/2612.05732v1\#Thmtheorem18}{Lemma~18}. Every pair disjoint in the original remains disjoint, so a lower bound for its mixed-pair cost applies to the original drawing.
+
+At $H$, the tripod model puts a collar around the circle and sends its edges to separate red and blue port intervals. A spiral from its vertex to its port has an integer shift $\delta$, the signed number of times it crosses the radial cut at the initial gap. The relative shifts determine the number of intersections of two such spirals. In the labels fixed above, for red $a$ and blue $c$, \href{https://arxiv.org/html/2612.05732v1\#Thmtheorem20}{Observation~20} gives
+\begin{equation}\label{eq:mixed}
+ \#(a\cap c)=\big|\delta_a-\delta_c-\ind_{\{c\text{ precedes }a\}}\big|.
+\end{equation}
+A parity mismatch makes this integer positive and forces payment for the pair.
+
+Unroll the red mass to $[0,L]$. On the interval of each red edge set $\varepsilon=+1$ for an even shift and $\varepsilon=-1$ for an odd shift. Let
+\[
+ S(t)=\int_0^t\varepsilon(u)\,du,\qquad X(t)=2S(t)-S(L).
+\]
+Take a blue endpoint after red prefix mass $t$ in this linear reading. If its shift is even, \eqref{eq:mixed} forces crossings with the odd red mass before it and the even red mass after it. Their combined mass is
+\[
+ \frac{t-S(t)}2 + \frac{L-t+S(L)-S(t)}2 =\frac{L-X(t)}2.
+\]
+An odd blue shift exchanges the two parities and forces the complementary mass $(L+X(t))/2$. Thus the mass forced for this blue endpoint is at least $(L-|X(t)|)/2$ for either choice of shift.
+
+The same circular location bounds all the endpoints simultaneously. The function $X$ is continuous, has slopes $\pm2$, and satisfies $X(L)=-X(0)$. Extend it by $X(t+L)=-X(t)$. This extension is $2$-Lipschitz. There is a zero $s\in[0,L]$, and $X$ vanishes at every $s+kL$, $k\in\mathbb Z$. Taking the nearest such zero gives $|X(t)|\le 2d_L(t,s)$. For the antipode $r=s+L/2\pmod L$, opposite points on a circle satisfy $d_L(t,r)+d_L(t,s)=L/2$. Consequently
+\[
+  \frac{L-|X(t)|}{2}\;\ge\;\frac L2-d_L(t,s)=d_L(t,r).
+\]
+Multiply by the corresponding blue weights and sum. This lower-bounds the mixed-pair cost by the minimum in \eqref{eq:result}. The two same-color classes and the mixed class partition the set of unordered pairs, so their three lower bounds add.
+
+\paragraph{Formalized inequality.} For integer weights, replace each red edge by $w_a$ units of its sign and double the position coordinate. The interpolated walk moves by one per half-unit. The Lean theorem \href{https://github.com/eybmits/eybmits/blob/proofs-in-passing/results/two-tube-crossings/lean/CircularParity.lean}{\texttt{CircularParity.mixedParityBound}} gives a single circular position bounding the mismatch mass for every integer prefix and both blue parities. The passage from drawing to shifts, the annulus theorem, and the geometric realization on the next page are used in written form.
+
+\newpage
+\section{Realizing the three bounds together}
+The circular objective has a minimizer at a blue demand position. On an open arc between consecutive distinct demands each summand is concave because its only possible interior corner is a downward bend at the antipode. Its continuous sum therefore takes a minimum at an endpoint of that arc. A single distinct demand also attains its minimum there.
+
+Choose a boundary gap immediately before a minimizing blue endpoint and use it as the new origin. Let $u_c\in[0,L]$ be the \emph{unwrapped} red prefix at $c$, retaining $L$ for a blue endpoint after all red edges. Assign all red spirals shift zero and assign the blue shifts by
+\[
+  \delta_c=\begin{cases}-1 & u_c\le L/2,\\ 0 & u_c>L/2.\end{cases}
+\]
+In \eqref{eq:mixed}, shift $-1$ charges precisely the prefix, and shift zero precisely the suffix. Each charged pair meets once. This pays $\min(u_c,L-u_c)$ for $c$ per unit of its weight, including ties and the two ends of the unwrapped interval.
+
+Within each port interval, place the edges in decreasing shift order, breaking ties by their vertex order. The red order is unchanged. For blue edges, a prefix of shift $-1$ moves after the suffix of shift zero, giving a cyclic rotation. The spirals of each color are disjoint. Indeed, for two ends $e<f$ of that color, equal shifts give zero intersections in the same port order. In the sole unequal case $\delta_e=-1$, $\delta_f=0$, reversing their port order gives $|1-1|=0$ by the collar formula preceding \href{https://arxiv.org/html/2612.05732v1\#Thmtheorem20}{Observation~20}. The mixed count \eqref{eq:mixed} depends only on the relative order of the two port intervals.
+
+Carry each color along its own strip by parallel segments. Cap the other remote hole temporarily. Outside the remote collar of the chosen color, its central spirals and strip segments form disjoint arcs in an annulus from the marked points of $H$ to the arriving ports. They identify the two marked boundary orders by parallel transport, including the cyclic rotation. In particular the clockwise port readings about the two end holes of a strip are reversed. On the outer circle of the remote collar, the direction with the exterior removed disk on the right is itself the reverse of the clockwise reading about its center. These reversals give the original filled-annulus order for the arriving ports. Hence an optimal simple annulus drawing of that color transfers into its remote collar with the specified ports. The two remote collars are disjoint. Combining them with the central spirals realizes point cost \eqref{eq:result}. Since $\pcr\le\cross$, the matching equality follows.
+
+\paragraph{Shared vertices.} At each vertex replace its incidences by a consecutive block of distinct endpoints. In any drawing, splitting in the order of the arcs in a small crossing-free half-disk preserves every interior crossing. Conversely a disjoint fan merges any chosen block back to its vertex. Each minimum is therefore the minimum of its matching counterparts over all such refinements. Apply \eqref{eq:result} using the same refinement for all three terms.
+
+\paragraph{Computation.} For a fixed refinement with $m$ edges and $b$ blue ends, compute two annulus optima by \href{https://arxiv.org/html/2612.05732v1\#Thmtheorem1}{Theorem 1}, then scan the prefix masses and compare all demand positions in $O(m+b^2)$ further arithmetic operations. The two annulus instances each take $O(m^{2+o(1)}\log\widehat w)$ time in the source model, $\widehat w=1+\max_e w_e$. For general shared vertices the equality transfers the source's \href{https://arxiv.org/html/2612.05732v1\#Thmtheorem4}{Theorem 4} bound $O(m^{11+o(1)}\log\widehat w)$ to the pair objective.
+
+\smallskip\noindent\small G.~Gutowski, D.~Jilg, I.~Rutter and A.~Wolff (2026). \href{https://arxiv.org/abs/2612.05732v1}{\emph{Crossing Numbers in the Annulus Revisited}}.\\ arXiv:2612.05732v1, 3 December 2026.
+\end{document}
