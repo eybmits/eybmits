@@ -1,0 +1,102 @@
+{
+  "as_of": "2026-12-04",
+  "basis": "Editorial proof priorities after reading the specified primary-source passages. Each 0–5 component refers to the scoped target. Priority equals 7 × importance + 5 × tractability + 5 × verifiability + 3 × novelty headroom. Headroom estimates the opportunity for an additional result. The eventual importance of a proved theorem is assessed separately.",
+  "weights_percent": {"importance": 35, "tractability": 25, "verifiability": 25, "novelty_headroom": 15},
+  "ranked_targets": [
+    {
+      "rank": 1,
+      "version": "2007.09713v1",
+      "source": "https://arxiv.org/html/2007.09713v1",
+      "locator": "Section VIII, Conjecture 3; Appendix E, Proposition 10",
+      "classification": "special case of an explicit conjecture plus a derived resource question",
+      "target": "For n ≥ 2, determine what gap 1/2 requires for the complete graph state K_n when every party measures only its fixed X or Z observable. Bound the gap when the number of global settings is restricted.",
+      "known": "The original paper gives the universal upper bound, finds equality through seven vertices and proves n settings are necessary and sufficient for some positive gap on K_n. A GHZ protocol with different local axes and frame-theoretic bounds are relevant comparators.",
+      "first_test": "Enumerate all fixed-axis settings for small n, derive the parity-check form, then express the worst syndrome rejection probability using finite Fourier coefficients.",
+      "prior_work": ["https://arxiv.org/abs/1909.08979", "https://doi.org/10.1016/j.acha.2019.08.003"],
+      "score": {"importance": 4, "tractability": 4, "verifiability": 5, "novelty_headroom": 3},
+      "priority": 82,
+      "rationale": "An exact resource bound would distinguish merely detecting errors from attaining the best gap. The complete-graph symmetry permits an exact Walsh analysis. Existing GHZ and frame results limit the novelty of the ingredients."
+    },
+    {
+      "rank": 2,
+      "version": "2612.05879v1",
+      "source": "https://arxiv.org/html/2612.05879v1#S5.SS2",
+      "locator": "Section 5.2, paragraph following Table 2",
+      "classification": "generalization of an explicitly reported observation",
+      "target": "Characterize the length-2m permutations with two increasing m-subsequences that admit no partition into increasing pairs, for every odd m.",
+      "known": "The authors report uniqueness at lengths 6 and 10 and single out the two skew increasing blocks as a family to examine. The corresponding exceptional complete bipartite graph is classical in equitable coloring.",
+      "first_test": "Split the vertices into two odd chains and test whether a comparable cross pair supplies a perfect matching; reconstruct the permutation when there is no such pair.",
+      "prior_work": ["https://doi.org/10.1016/0012-365X(94)00092-W", "https://arxiv.org/html/2511.03957v1#S1"],
+      "score": {"importance": 2, "tractability": 5, "verifiability": 5, "novelty_headroom": 2},
+      "priority": 70,
+      "rationale": "The generalization is narrow, explicitly motivated and amenable to a short constructive proof. Classical equitable coloring already supplies the graph obstruction."
+    },
+    {
+      "rank": 3,
+      "version": "2612.05055v1",
+      "source": "https://arxiv.org/html/2612.05055v1",
+      "locator": "Final paragraph before Author contributions, after the maximum-error counterexample",
+      "classification": "explicit future direction",
+      "target": "Bound the input-averaged deviation of near-optimal (n,n−1) quantum random access code states and their readout measurements with one common unitary alignment.",
+      "known": "The paper proves exact rigidity and rules out a uniformly polynomial-in-n bound of the proposed power form for maximum error across all inputs. It cites robust results for two input bits.",
+      "first_test": "Fix n=3 and quantify one of the equality-to-stability steps in the Gram matrix argument.",
+      "score": {"importance": 4, "tractability": 2, "verifiability": 3, "novelty_headroom": 3},
+      "priority": 62,
+      "rationale": "Robust certification is relevant experimentally. Finite dimension offers an entry point, but consistent phase and measurement alignment requires more than a numerical optimum."
+    },
+    {
+      "rank": 4,
+      "version": "2209.15114v3",
+      "source": "https://arxiv.org/pdf/2209.15114v3#page=7",
+      "locator": "Section 3.2, Question 6",
+      "classification": "numbered author question, scoped to an infinite family",
+      "target": "Find a provable infinite family of sizes for which the rank counts NN(m,n) of overpartition pairs fail unimodality as m varies, or prove an explicit region of monotonicity.",
+      "known": "The authors give symmetry and report numerical evidence of non-unimodality. A single computed instance would repeat that evidence.",
+      "first_test": "Use the two-variable generating function in (8) to derive exact near-boundary coefficients and compare neighboring ranks.",
+      "score": {"importance": 2, "tractability": 3, "verifiability": 4, "novelty_headroom": 3},
+      "priority": 58,
+      "rationale": "A certified infinite family adds a clear advance over numerical evidence. Checking the intended statistic against later work is required before publication."
+    },
+    {
+      "rank": 5,
+      "version": "2612.05168v1",
+      "source": "https://arxiv.org/html/2612.05168v1",
+      "locator": "Discussion, paragraphs on gap dependence and multi-round lower bounds",
+      "classification": "explicit open direction",
+      "target": "Sharpen the single-round quantum best-arm identification lower bound's dependence on the second-best gap, or match it by a protocol over an explicit promised gap range.",
+      "known": "The authors distinguish the constant-gap regime and identify the inverse square-root dependence as an unresolved issue.",
+      "first_test": "Audit the dependence on the gap in the hard-instance family and isolate the polynomial approximation step losing the exponent.",
+      "score": {"importance": 4, "tractability": 1, "verifiability": 2, "novelty_headroom": 4},
+      "priority": 55,
+      "rationale": "A matching bound would clarify the role of adaptivity, but the polynomial method and oracle model require specialist verification."
+    },
+    {
+      "rank": 6,
+      "version": "2612.05732v1",
+      "source": "https://arxiv.org/html/2612.05732v1",
+      "locator": "Discussion of three holes before Appendix B.3, which exhibits a failure of the local-move argument",
+      "classification": "explicit conjecture",
+      "target": "Do the minimum crossing count and minimum number of crossing edge pairs coincide for the three-hole model with prescribed cyclic orders?",
+      "known": "The authors resolve the annulus case, conjecture equality for three holes and give counterexamples to a direct extension of their local simplification method.",
+      "first_test": "Restrict the weighted tripartite instance to few terminals per hole and seek an exact certificate or a simple optimal drawing.",
+      "score": {"importance": 4, "tractability": 1, "verifiability": 2, "novelty_headroom": 4},
+      "priority": 55,
+      "rationale": "This has a clean topological statement, but a certificate for one drawing does not bound all possible drawings. It follows the equally scored quantum lead by editorial tie-break."
+    }
+  ],
+  "screened_out_targets": [
+    {
+      "version": "1312.0036v1",
+      "target": "The Sensitivity Conjecture mentioned as open in the 2013 Weak Parity paper.",
+      "decision": "Closed by later work. Other weak-parity bounds would need their own review.",
+      "source": "https://arxiv.org/abs/1312.0036v1",
+      "closure": "https://arxiv.org/abs/1907.00847v2"
+    },
+    {
+      "version": "2612.05174v1",
+      "target": "Open Problem 1.1 on Ehrhart-equivalent lattice polytopes.",
+      "decision": "The source itself gives an affirmative answer in Theorem 1.2.",
+      "source": "https://arxiv.org/html/2612.05174v1"
+    }
+  ]
+}

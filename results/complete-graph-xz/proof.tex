@@ -1,0 +1,76 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=18mm,bottom=18mm,left=22mm,right=22mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,microtype,booktabs}
+\usepackage[hidelinks,pdftitle={X/Z verification of complete graph states}]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\pagestyle{empty}
+\newcommand{\F}{\mathbb F_2}
+\begin{document}
+{\small\textsc{Proofs in Passing}\hfill 4 December 2026}\par
+\vspace{3pt}
+{\LARGE\bfseries X/Z verification of complete graph states\par}
+\vspace{3pt}
+Dangniam, Han and Zhu conjectured that every graph with an edge has optimal X/Z verification
+gap $1/2$. For the complete graph $K_n$, their Proposition~10 gives the minimum of $n$ settings for a
+positive gap. Here we determine the cost of attaining the optimum and give sharp intermediate
+budgets. The gap is the minimum rejection probability on states orthogonal to the target.
+
+\textbf{Theorem.} Consider nonadaptive mixtures of local X/Z product measurements on $|K_n\rangle$,
+$n\ge2$, with perfect completeness. Set $M=2^{n-1}$. With at most $m$ different settings, $1\le m\le M$,
+the gap satisfies
+\[
+  \nu\ \le\ \frac{1}{2}\left(1-\sqrt{\frac{M-m}{m(M-1)}}\right).
+\]
+The optimum $1/2$ requires choosing each of the $M$ odd X-masks with probability $1/M$.
+Canonical tests with these weights attain it. When $n=2r+1$, equality also holds at both
+budgets $m=(M\pm2^r)/2$. At five qubits the optimal gaps for 6, 10 and 16 settings are
+$1/3$, $2/5$ and $1/2$, respectively.
+
+\textbf{1. Which test does a setting perform?}
+Let $S\in\F^n$ mark the sites measured in X; all other sites are measured in Z.
+The canonical test accepts precisely the target's possible outcomes, so it dominates every
+perfectly complete rule at that setting in rejection probability.
+A product of graph stabilizer generators indexed by $D\in\F^n$ has X and Z masks $D$
+and $\Gamma D$, where $\Gamma=J+I$ over $\F$ and $J$ is the all-ones matrix.
+Compatibility requires $D\subseteq S$ and $(\Gamma D)_i=0$ on $S$. Thus
+$D_i=|D|\bmod 2$ for every $i\in S$. The only possible nonidentity product has $D=S$ with
+$|S|$ odd. By the stabilizer projector formula, an even mask accepts every state; an odd
+mask checks this one stabilizer. On the graph-basis vector $Z^e|K_n\rangle$ it rejects
+exactly when $e\cdot S=1$. These vectors diagonalize every canonical test.
+
+\textbf{2. Pass to the binary cube.}
+Write an odd mask as $S=(x,1+\sum_i x_i)$ for $x\in\F^{n-1}$. Let $t$ be the total
+weight on odd masks and $p$ their conditional distribution. If $t=0$ the gap is zero.
+Otherwise put $\widehat p(a)=\sum_x p(x)(-1)^{a\cdot x}$ and
+$B=\max_{a\ne0}|\widehat p(a)|$. As $e\ne0$ varies, $e\cdot S$ runs through the constant
+one and both affine functions $a\cdot x$, $1+a\cdot x$ for every $a\ne0$.
+The worst rejection probability for canonical tests is therefore $t(1-B)/2$.
+It reaches $1/2$ exactly when $t=1$ and every nonconstant coefficient vanishes.
+Walsh inversion then forces $p(x)=1/M$.
+
+\textbf{3. Limit the support.}
+Cauchy--Schwarz on at most $m$ points and Parseval on the cube give
+\[
+   M/m\ \le\ M\sum_x p(x)^2
+   =\sum_a\widehat p(a)^2\ \le\ 1+(M-1)B^2.
+\]
+This is the Welch bound on the $M$ weighted character vectors. Step~1 extends the result
+to all perfectly complete acceptance rules.
+At $m=M-1$, uniform sampling on all but one point has $B=1/(M-1)$ and attains equality.
+
+\textbf{4. Attain the bound.}
+For $n=2r+1$ put $N=2^r$ and write $x=(u,v)\in\F^r\times\F^r$.
+Choose uniformly among the $m_b=(N^2+(-1)^b N)/2$ points with $u\cdot v=b$.
+Indeed $\sum_{u,v}(-1)^{u\cdot v+a\cdot u+c\cdot v}=N(-1)^{a\cdot c}$ by summing
+over $v$ first. Expanding the level-set indicator as $(1+(-1)^{b+u\cdot v})/2$
+gives the stated size at frequency zero and magnitude $N/(2m_b)$ for every nonconstant
+normalized coefficient. Both inequalities in Step~3 are equalities. \hfill$\square$
+
+\vfill
+{\footnotesize \textit{Sources.} \href{https://arxiv.org/abs/2007.09713}{Dangniam, Han \& Zhu (2020), Conjecture~3 and Appendix~E};
+\href{https://arxiv.org/abs/1909.08979}{Li, Han \& Zhu (2020), Proposition~1}, for the related GHZ Pauli protocol;
+\href{https://doi.org/10.1109/TIT.1974.1055219}{Welch (1974)}, for the correlation bound;
+\href{https://doi.org/10.1016/0097-3165(76)90024-8}{Rothaus (1976)}, for bent functions.}
+\end{document}

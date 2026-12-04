@@ -1,0 +1,1783 @@
+{
+  "as_of": "2026-12-04",
+  "basis": "Metadata signals rank paper-reading priority only. A passing keyword may concern a solved question. Claim verification and scientific importance require a separate sourced assessment.",
+  "queries": [
+    {
+      "lane": "recent/quantum-algorithms",
+      "query_url": "https://export.arxiv.org/api/query?start=0&max_results=40&sortBy=submittedDate&sortOrder=descending&search_query=%28cat%3Aquant-ph+AND+%28abs%3Aalgorithm+OR+abs%3Acomplexity+OR+abs%3Aquery+OR+abs%3Acircuit%29%29+AND+submittedDate%3A%5B202611200000+TO+202612042359%5D",
+      "feed_updated": "2026-12-04T10:10:16Z",
+      "returned": 40,
+      "new_selections": 10
+    },
+    {
+      "lane": "recent/error-correction",
+      "query_url": "https://export.arxiv.org/api/query?start=0&max_results=40&sortBy=submittedDate&sortOrder=descending&search_query=%28cat%3Aquant-ph+AND+%28abs%3A%22error+correction%22+OR+abs%3Astabilizer+OR+abs%3A%22quantum+codes%22+OR+abs%3A%22fault+tolerant%22%29%29+AND+submittedDate%3A%5B202611200000+TO+202612042359%5D",
+      "feed_updated": "2026-12-04T10:10:22Z",
+      "returned": 40,
+      "new_selections": 10
+    },
+    {
+      "lane": "recent/quantum-information",
+      "query_url": "https://export.arxiv.org/api/query?start=0&max_results=40&sortBy=submittedDate&sortOrder=descending&search_query=%28cat%3Aquant-ph+AND+%28abs%3Aentanglement+OR+abs%3Achannel+OR+abs%3Ameasurement+OR+abs%3Anonlocality%29%29+AND+submittedDate%3A%5B202611200000+TO+202612042359%5D",
+      "feed_updated": "2026-12-04T10:10:27Z",
+      "returned": 40,
+      "new_selections": 10
+    },
+    {
+      "lane": "recent/combinatorics",
+      "query_url": "https://export.arxiv.org/api/query?start=0&max_results=40&sortBy=submittedDate&sortOrder=descending&search_query=%28cat%3Amath.CO%29+AND+submittedDate%3A%5B202611200000+TO+202612042359%5D",
+      "feed_updated": "2026-12-04T10:10:34Z",
+      "returned": 40,
+      "new_selections": 10
+    },
+    {
+      "lane": "recent/number-theory-algebra",
+      "query_url": "https://export.arxiv.org/api/query?start=0&max_results=40&sortBy=submittedDate&sortOrder=descending&search_query=%28%28cat%3Amath.NT+OR+cat%3Amath.AC+OR+cat%3Amath.RA%29%29+AND+submittedDate%3A%5B202611200000+TO+202612042359%5D",
+      "feed_updated": "2026-12-04T10:10:38Z",
+      "returned": 40,
+      "new_selections": 10
+    },
+    {
+      "lane": "recent/logic-optimization",
+      "query_url": "https://export.arxiv.org/api/query?start=0&max_results=40&sortBy=submittedDate&sortOrder=descending&search_query=%28%28cat%3Amath.LO+OR+cat%3Amath.OC+OR+cat%3Acs.DM%29%29+AND+submittedDate%3A%5B202611200000+TO+202612042359%5D",
+      "feed_updated": "2026-12-04T10:10:43Z",
+      "returned": 40,
+      "new_selections": 10
+    },
+    {
+      "lane": "archive/quantum-algorithms",
+      "query_url": "https://export.arxiv.org/api/query?start=0&max_results=40&sortBy=submittedDate&sortOrder=descending&search_query=%28cat%3Aquant-ph+AND+%28abs%3Aalgorithm+OR+abs%3Acomplexity+OR+abs%3Aquery+OR+abs%3Acircuit%29%29+AND+submittedDate%3A%5B201311010000+TO+201311302359%5D",
+      "feed_updated": "2026-12-04T10:10:47Z",
+      "returned": 40,
+      "new_selections": 5
+    },
+    {
+      "lane": "archive/quantum-information",
+      "query_url": "https://export.arxiv.org/api/query?start=0&max_results=40&sortBy=submittedDate&sortOrder=descending&search_query=%28cat%3Aquant-ph+AND+%28abs%3Aentanglement+OR+abs%3Achannel+OR+abs%3Ameasurement+OR+abs%3Anonlocality%29%29+AND+submittedDate%3A%5B201804010000+TO+201804302359%5D",
+      "feed_updated": "2026-12-04T10:10:53Z",
+      "returned": 40,
+      "new_selections": 5
+    },
+    {
+      "lane": "archive/number-theory-algebra",
+      "query_url": "https://export.arxiv.org/api/query?start=0&max_results=40&sortBy=submittedDate&sortOrder=descending&search_query=%28%28cat%3Amath.NT+OR+cat%3Amath.AC+OR+cat%3Amath.RA%29%29+AND+submittedDate%3A%5B202209010000+TO+202209302359%5D",
+      "feed_updated": "2026-12-04T10:10:57Z",
+      "returned": 40,
+      "new_selections": 5
+    },
+    {
+      "lane": "archive/combinatorics",
+      "query_url": "https://export.arxiv.org/api/query?start=0&max_results=40&sortBy=submittedDate&sortOrder=descending&search_query=%28cat%3Amath.CO%29+AND+submittedDate%3A%5B201002010000+TO+201002282359%5D",
+      "feed_updated": "2026-12-04T10:11:01Z",
+      "returned": 40,
+      "new_selections": 5
+    },
+    {
+      "lane": "editorial/watchlist",
+      "query_url": "https://export.arxiv.org/api/query?start=0&max_results=2&sortBy=submittedDate&sortOrder=descending&id_list=2007.09713%2C2612.05879v1",
+      "feed_updated": "2026-12-04T10:11:12Z",
+      "returned": 2,
+      "new_selections": 1
+    }
+  ],
+  "signals": [
+    {
+      "weight": 4,
+      "name": "author-uncertainty",
+      "pattern": "\\b(remains? open|remains? unknown|we conjecture|we ask whether|open questions?|we pose|open problems?)\\b"
+    },
+    {
+      "weight": 2,
+      "name": "formal-objects",
+      "pattern": "\\b(graphs?|codes?|permutations?|matrices|lattices?|polynomials?|finite fields?|circuits?)\\b"
+    },
+    {
+      "weight": 2,
+      "name": "proof-method",
+      "pattern": "\\b(lemmas?|theorems?|we prove|we show|characteri[sz](e|ation)|necessary and sufficient|tight bounds?)\\b"
+    },
+    {
+      "weight": 1,
+      "name": "finite-witness",
+      "pattern": "\\b(counterexamples?|certificates?|enumerat(e|ion)|finite|exact|algorithm)\\b"
+    }
+  ],
+  "papers": [
+    {
+      "id": "1312.0036",
+      "version": "1312.0036v1",
+      "url": "https://arxiv.org/abs/1312.0036v1",
+      "title": "Weak Parity",
+      "submitted": "2013-11-29",
+      "updated": "2013-11-29",
+      "categories": [
+        "cs.CC",
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "author-uncertainty": 4,
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 9,
+      "lane": "archive/quantum-algorithms",
+      "also_found_in": [],
+      "reading_rank": 1
+    },
+    {
+      "id": "2612.05174",
+      "version": "2612.05174v1",
+      "url": "https://arxiv.org/abs/2612.05174v1",
+      "title": "Ehrhart-equivalent lattice polytopes are $\\mathrm{GL}_d(\\mathbb{Z})$-equidecomposable",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.CO"
+      ],
+      "reading_signals": {
+        "author-uncertainty": 4,
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 9,
+      "lane": "recent/combinatorics",
+      "also_found_in": [],
+      "reading_rank": 2
+    },
+    {
+      "id": "2612.05732",
+      "version": "2612.05732v1",
+      "url": "https://arxiv.org/abs/2612.05732v1",
+      "title": "Crossing Numbers in the Annulus Revisited",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "cs.CG",
+        "math.CO"
+      ],
+      "reading_signals": {
+        "author-uncertainty": 4,
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 9,
+      "lane": "recent/combinatorics",
+      "also_found_in": [],
+      "reading_rank": 3
+    },
+    {
+      "id": "2612.05704",
+      "version": "2612.05704v1",
+      "url": "https://arxiv.org/abs/2612.05704v1",
+      "title": "Totally colored $(F, \\varphi)$-irregular graphs",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.CO"
+      ],
+      "reading_signals": {
+        "author-uncertainty": 4,
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 8,
+      "lane": "recent/combinatorics",
+      "also_found_in": [],
+      "reading_rank": 4
+    },
+    {
+      "id": "2612.06264",
+      "version": "2612.06264v1",
+      "url": "https://arxiv.org/abs/2612.06264v1",
+      "title": "Lexicographic amplification for directed hypergraphs",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.CO"
+      ],
+      "reading_signals": {
+        "author-uncertainty": 4,
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 8,
+      "lane": "recent/combinatorics",
+      "also_found_in": [],
+      "reading_rank": 5
+    },
+    {
+      "id": "1311.6777",
+      "version": "1311.6777v3",
+      "url": "https://arxiv.org/abs/1311.6777v3",
+      "title": "Quantum Algorithms for Learning Symmetric Juntas via the Adversary Bound",
+      "submitted": "2013-11-26",
+      "updated": "2014-10-27",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "author-uncertainty": 4,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 7,
+      "lane": "archive/quantum-algorithms",
+      "also_found_in": [],
+      "reading_rank": 6
+    },
+    {
+      "id": "2612.05325",
+      "version": "2612.05325v1",
+      "url": "https://arxiv.org/abs/2612.05325v1",
+      "title": "Exact polynomial-time algorithms for weighted partial K-means with individual exclusion costs",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.OC",
+        "cs.DS"
+      ],
+      "reading_signals": {
+        "author-uncertainty": 4,
+        "formal-objects": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 7,
+      "lane": "recent/logic-optimization",
+      "also_found_in": [],
+      "reading_rank": 7
+    },
+    {
+      "id": "2612.06204",
+      "version": "2612.06204v1",
+      "url": "https://arxiv.org/abs/2612.06204v1",
+      "title": "Shallow quantum circuits beat prime modular circuits",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "quant-ph",
+        "cs.CC"
+      ],
+      "reading_signals": {
+        "author-uncertainty": 4,
+        "formal-objects": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 7,
+      "lane": "recent/quantum-algorithms",
+      "also_found_in": [],
+      "reading_rank": 8
+    },
+    {
+      "id": "1804.10543",
+      "version": "1804.10543v2",
+      "url": "https://arxiv.org/abs/1804.10543v2",
+      "title": "Quantum chaos and entanglement in ergodic and non-ergodic systems",
+      "submitted": "2018-04-27",
+      "updated": "2019-02-22",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "author-uncertainty": 4,
+        "proof-method": 2
+      },
+      "reading_priority": 6,
+      "lane": "archive/quantum-information",
+      "also_found_in": [],
+      "reading_rank": 9
+    },
+    {
+      "id": "1804.10594",
+      "version": "1804.10594v2",
+      "url": "https://arxiv.org/abs/1804.10594v2",
+      "title": "Entangled states in the role of witnesses",
+      "submitted": "2018-04-27",
+      "updated": "2020-03-01",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "author-uncertainty": 4,
+        "proof-method": 2
+      },
+      "reading_priority": 6,
+      "lane": "archive/quantum-information",
+      "also_found_in": [],
+      "reading_rank": 10
+    },
+    {
+      "id": "2209.15114",
+      "version": "2209.15114v3",
+      "url": "https://arxiv.org/abs/2209.15114v3",
+      "title": "Equidistribution and partition polynomials",
+      "submitted": "2022-09-29",
+      "updated": "2023-10-22",
+      "categories": [
+        "math.NT",
+        "math.CO"
+      ],
+      "reading_signals": {
+        "author-uncertainty": 4,
+        "formal-objects": 2
+      },
+      "reading_priority": 6,
+      "lane": "archive/number-theory-algebra",
+      "also_found_in": [],
+      "reading_rank": 11
+    },
+    {
+      "id": "2612.02264",
+      "version": "2612.02264v1",
+      "url": "https://arxiv.org/abs/2612.02264v1",
+      "title": "Resource-efficient quantum simulation of $(2+1)$-dimensional $\\mathbb{Z}_d$ lattice gauge theory using qudits",
+      "submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "categories": [
+        "quant-ph",
+        "hep-lat"
+      ],
+      "reading_signals": {
+        "author-uncertainty": 4,
+        "formal-objects": 2
+      },
+      "reading_priority": 6,
+      "lane": "recent/error-correction",
+      "also_found_in": [],
+      "reading_rank": 12
+    },
+    {
+      "id": "2612.05578",
+      "version": "2612.05578v1",
+      "url": "https://arxiv.org/abs/2612.05578v1",
+      "title": "Diversity of Solutions in Mathematical Optimisation",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.OC"
+      ],
+      "reading_signals": {
+        "author-uncertainty": 4,
+        "formal-objects": 2
+      },
+      "reading_priority": 6,
+      "lane": "recent/logic-optimization",
+      "also_found_in": [],
+      "reading_rank": 13
+    },
+    {
+      "id": "2612.05879",
+      "version": "2612.05879v1",
+      "url": "https://arxiv.org/abs/2612.05879v1",
+      "title": "Equitable Increasing Decompositions of Permutations",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.CO",
+        "cs.CC",
+        "cs.DM"
+      ],
+      "reading_signals": {
+        "author-uncertainty": 4,
+        "formal-objects": 2
+      },
+      "reading_priority": 6,
+      "lane": "recent/combinatorics",
+      "also_found_in": [
+        "recent/logic-optimization",
+        "editorial/watchlist"
+      ],
+      "reading_rank": 14
+    },
+    {
+      "id": "1002.4279",
+      "version": "1002.4279v2",
+      "url": "https://arxiv.org/abs/1002.4279v2",
+      "title": "On the non-ergodicity of the Swendsen-Wang-Kotecky algorithm on the kagome lattice",
+      "submitted": "2010-02-23",
+      "updated": "2010-05-21",
+      "categories": [
+        "cond-mat.stat-mech",
+        "hep-lat",
+        "math.CO"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "archive/combinatorics",
+      "also_found_in": [],
+      "reading_rank": 15
+    },
+    {
+      "id": "1002.4377",
+      "version": "1002.4377v1",
+      "url": "https://arxiv.org/abs/1002.4377v1",
+      "title": "Regularity partitions and the topology of graphons",
+      "submitted": "2010-02-23",
+      "updated": "2010-02-23",
+      "categories": [
+        "math.CO",
+        "math.PR"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "archive/combinatorics",
+      "also_found_in": [],
+      "reading_rank": 16
+    },
+    {
+      "id": "1002.4529",
+      "version": "1002.4529v2",
+      "url": "https://arxiv.org/abs/1002.4529v2",
+      "title": "Coloring geometric hyper-graph defined by an arrangement of half-planes",
+      "submitted": "2010-02-24",
+      "updated": "2011-08-04",
+      "categories": [
+        "math.CO"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "archive/combinatorics",
+      "also_found_in": [],
+      "reading_rank": 17
+    },
+    {
+      "id": "1002.4598",
+      "version": "1002.4598v2",
+      "url": "https://arxiv.org/abs/1002.4598v2",
+      "title": "Strong Repetitions in Sturmian Strings",
+      "submitted": "2010-02-24",
+      "updated": "2011-03-07",
+      "categories": [
+        "math.CO"
+      ],
+      "reading_signals": {
+        "author-uncertainty": 4,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "archive/combinatorics",
+      "also_found_in": [],
+      "reading_rank": 18
+    },
+    {
+      "id": "1311.4819",
+      "version": "1311.4819v1",
+      "url": "https://arxiv.org/abs/1311.4819v1",
+      "title": "Orthogonal polynomials of equilibrium measures supported on Cantor sets",
+      "submitted": "2013-11-19",
+      "updated": "2013-11-19",
+      "categories": [
+        "math.NA",
+        "math-ph",
+        "math.CV",
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "archive/quantum-algorithms",
+      "also_found_in": [],
+      "reading_rank": 19
+    },
+    {
+      "id": "1805.00109",
+      "version": "1805.00109v2",
+      "url": "https://arxiv.org/abs/1805.00109v2",
+      "title": "Quantum computational finance: Monte Carlo pricing of financial derivatives",
+      "submitted": "2018-04-30",
+      "updated": "2018-08-21",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "archive/quantum-information",
+      "also_found_in": [],
+      "reading_rank": 20
+    },
+    {
+      "id": "2209.15033",
+      "version": "2209.15033v1",
+      "url": "https://arxiv.org/abs/2209.15033v1",
+      "title": "Isomorphism classes of Drinfeld modules over finite fields",
+      "submitted": "2022-09-29",
+      "updated": "2022-09-29",
+      "categories": [
+        "math.NT"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "archive/number-theory-algebra",
+      "also_found_in": [],
+      "reading_rank": 21
+    },
+    {
+      "id": "2612.02172",
+      "version": "2612.02172v2",
+      "url": "https://arxiv.org/abs/2612.02172v2",
+      "title": "Dyson Carleman Quantum Algorithm for nonlinear differential equations",
+      "submitted": "2026-12-01",
+      "updated": "2026-12-02",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/error-correction",
+      "also_found_in": [],
+      "reading_rank": 22
+    },
+    {
+      "id": "2612.02204",
+      "version": "2612.02204v1",
+      "url": "https://arxiv.org/abs/2612.02204v1",
+      "title": "Spectral gap, stability, and $\\mathbb{Z}_2$ topological order for triangular-lattice Rokhsar-Kivelson and Moessner-Sondhi quantum dimer models",
+      "submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "categories": [
+        "cond-mat.str-el",
+        "math-ph",
+        "math.PR",
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/error-correction",
+      "also_found_in": [],
+      "reading_rank": 23
+    },
+    {
+      "id": "2612.02314",
+      "version": "2612.02314v1",
+      "url": "https://arxiv.org/abs/2612.02314v1",
+      "title": "Quantum distance of large symmetry-sector codes equals a classical systole",
+      "submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "categories": [
+        "quant-ph",
+        "math-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/error-correction",
+      "also_found_in": [],
+      "reading_rank": 24
+    },
+    {
+      "id": "2612.04259",
+      "version": "2612.04259v1",
+      "url": "https://arxiv.org/abs/2612.04259v1",
+      "title": "Error Detection versus Zero-Noise Extrapolation for Logical CCZ Magic in the [[8,3,2]] Code on Heavy-Hex and Trapped-Ion Processors",
+      "submitted": "2026-12-02",
+      "updated": "2026-12-02",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/error-correction",
+      "also_found_in": [],
+      "reading_rank": 25
+    },
+    {
+      "id": "2612.04519",
+      "version": "2612.04519v1",
+      "url": "https://arxiv.org/abs/2612.04519v1",
+      "title": "Nontriviality proof of the three-fermion QCA in 3d",
+      "submitted": "2026-12-02",
+      "updated": "2026-12-02",
+      "categories": [
+        "math-ph",
+        "cond-mat.str-el",
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/quantum-algorithms",
+      "also_found_in": [],
+      "reading_rank": 26
+    },
+    {
+      "id": "2612.04934",
+      "version": "2612.04934v1",
+      "url": "https://arxiv.org/abs/2612.04934v1",
+      "title": "Finite Fourier transform of doubly singular binary quintic forms",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.NT"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/number-theory-algebra",
+      "also_found_in": [],
+      "reading_rank": 27
+    },
+    {
+      "id": "2612.05055",
+      "version": "2612.05055v1",
+      "url": "https://arxiv.org/abs/2612.05055v1",
+      "title": "Exact Rigidity of Optimal $(n,n-1)$ Quantum Random Access Codes",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/quantum-algorithms",
+      "also_found_in": [
+        "recent/quantum-information"
+      ],
+      "reading_rank": 28
+    },
+    {
+      "id": "2612.05064",
+      "version": "2612.05064v1",
+      "url": "https://arxiv.org/abs/2612.05064v1",
+      "title": "When Waves Compete: Complexity and the Price of Decoupling in Multi-Wave Bottleneck Transportation",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.OC",
+        "cs.CC",
+        "cs.DS"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/logic-optimization",
+      "also_found_in": [],
+      "reading_rank": 29
+    },
+    {
+      "id": "2612.05090",
+      "version": "2612.05090v1",
+      "url": "https://arxiv.org/abs/2612.05090v1",
+      "title": "Liar's Vertex-Edge Domination on Distance-Hereditary and Chordal Bipartite Graphs",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "cs.DS",
+        "cs.DM"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/logic-optimization",
+      "also_found_in": [],
+      "reading_rank": 30
+    },
+    {
+      "id": "2612.05103",
+      "version": "2612.05103v1",
+      "url": "https://arxiv.org/abs/2612.05103v1",
+      "title": "Tomography shows that the de Finetti hierarchy is complete for global inequality constraints",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.OC",
+        "math-ph",
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/quantum-information",
+      "also_found_in": [
+        "recent/logic-optimization"
+      ],
+      "reading_rank": 31
+    },
+    {
+      "id": "2612.05168",
+      "version": "2612.05168v1",
+      "url": "https://arxiv.org/abs/2612.05168v1",
+      "title": "Quantum Best Arm Identification with Limited Round of Adaptivity: Lower Bounds and Algorithms",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "cs.LG",
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/quantum-algorithms",
+      "also_found_in": [],
+      "reading_rank": 32
+    },
+    {
+      "id": "2612.05246",
+      "version": "2612.05246v1",
+      "url": "https://arxiv.org/abs/2612.05246v1",
+      "title": "Second-order classical capacity of entanglement-breaking quantum channels",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/quantum-information",
+      "also_found_in": [],
+      "reading_rank": 33
+    },
+    {
+      "id": "2612.05310",
+      "version": "2612.05310v1",
+      "url": "https://arxiv.org/abs/2612.05310v1",
+      "title": "The Takagi Function and the Maximum Span of Interval Edge-Colorings",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.CO",
+        "cs.DM",
+        "cs.DS",
+        "math.CA"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/combinatorics",
+      "also_found_in": [
+        "recent/logic-optimization"
+      ],
+      "reading_rank": 34
+    },
+    {
+      "id": "2612.05392",
+      "version": "2612.05392v1",
+      "url": "https://arxiv.org/abs/2612.05392v1",
+      "title": "Optimal Balanced Separators for Mixed Ball and Sphere Graphs",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "cs.CG",
+        "cs.DM",
+        "cs.DS",
+        "math.CO"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/combinatorics",
+      "also_found_in": [
+        "recent/logic-optimization"
+      ],
+      "reading_rank": 35
+    },
+    {
+      "id": "2612.05447",
+      "version": "2612.05447v1",
+      "url": "https://arxiv.org/abs/2612.05447v1",
+      "title": "Gate-Level Implementation of the Quantum Pathwise Lasso",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "quant-ph",
+        "cs.ET",
+        "cs.LG"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/quantum-algorithms",
+      "also_found_in": [
+        "recent/quantum-information"
+      ],
+      "reading_rank": 36
+    },
+    {
+      "id": "2612.05586",
+      "version": "2612.05586v1",
+      "url": "https://arxiv.org/abs/2612.05586v1",
+      "title": "The structure of Gem-induced-minor-free graphs",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.CO",
+        "cs.DM"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/combinatorics",
+      "also_found_in": [
+        "recent/logic-optimization"
+      ],
+      "reading_rank": 37
+    },
+    {
+      "id": "2612.05763",
+      "version": "2612.05763v1",
+      "url": "https://arxiv.org/abs/2612.05763v1",
+      "title": "Mahonian pattern functions, nonnegative and integral representations",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.CO"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/combinatorics",
+      "also_found_in": [],
+      "reading_rank": 38
+    },
+    {
+      "id": "2612.06260",
+      "version": "2612.06260v1",
+      "url": "https://arxiv.org/abs/2612.06260v1",
+      "title": "Sampling from Pauli Representations of Quantum States",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "quant-ph",
+        "physics.comp-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/quantum-algorithms",
+      "also_found_in": [
+        "recent/quantum-information"
+      ],
+      "reading_rank": 39
+    },
+    {
+      "id": "2612.06271",
+      "version": "2612.06271v1",
+      "url": "https://arxiv.org/abs/2612.06271v1",
+      "title": "Regularity of intermediate ideals between powers of edge ideals",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.AC",
+        "math.CO"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/combinatorics",
+      "also_found_in": [
+        "recent/number-theory-algebra"
+      ],
+      "reading_rank": 40
+    },
+    {
+      "id": "2612.06286",
+      "version": "2612.06286v1",
+      "url": "https://arxiv.org/abs/2612.06286v1",
+      "title": "Local ground-state stability under distant perturbations and weak errors in long-range quantum systems",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "quant-ph",
+        "math-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 5,
+      "lane": "recent/quantum-algorithms",
+      "also_found_in": [
+        "recent/error-correction",
+        "recent/quantum-information"
+      ],
+      "reading_rank": 41
+    },
+    {
+      "id": "1002.4304",
+      "version": "1002.4304v3",
+      "url": "https://arxiv.org/abs/1002.4304v3",
+      "title": "A proof of the McKay-Radziszowski subgraph counting conjecture",
+      "submitted": "2010-02-23",
+      "updated": "2010-05-16",
+      "categories": [
+        "math.CO"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "archive/combinatorics",
+      "also_found_in": [],
+      "reading_rank": 42
+    },
+    {
+      "id": "1311.5619",
+      "version": "1311.5619v3",
+      "url": "https://arxiv.org/abs/1311.5619v3",
+      "title": "Towards universal quantum computation through relativistic motion",
+      "submitted": "2013-11-21",
+      "updated": "2016-02-11",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall",
+        "gr-qc"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "archive/quantum-algorithms",
+      "also_found_in": [],
+      "reading_rank": 43
+    },
+    {
+      "id": "1311.6101",
+      "version": "1311.6101v3",
+      "url": "https://arxiv.org/abs/1311.6101v3",
+      "title": "Space-Time Circuit-to-Hamiltonian Construction and Its Applications",
+      "submitted": "2013-11-24",
+      "updated": "2014-04-04",
+      "categories": [
+        "quant-ph",
+        "cond-mat.str-el",
+        "gr-qc"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "archive/quantum-algorithms",
+      "also_found_in": [],
+      "reading_rank": 44
+    },
+    {
+      "id": "2209.14428",
+      "version": "2209.14428v2",
+      "url": "https://arxiv.org/abs/2209.14428v2",
+      "title": "On Pidduck polynomials and zeros of the Riemann zeta function",
+      "submitted": "2022-09-28",
+      "updated": "2022-11-28",
+      "categories": [
+        "math.NT",
+        "hep-th"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "archive/number-theory-algebra",
+      "also_found_in": [],
+      "reading_rank": 45
+    },
+    {
+      "id": "2209.14725",
+      "version": "2209.14725v1",
+      "url": "https://arxiv.org/abs/2209.14725v1",
+      "title": "A note on polynomial equations over algebras",
+      "submitted": "2022-09-29",
+      "updated": "2022-09-29",
+      "categories": [
+        "math.RA",
+        "math.AG"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "archive/number-theory-algebra",
+      "also_found_in": [],
+      "reading_rank": 46
+    },
+    {
+      "id": "2209.14957",
+      "version": "2209.14957v2",
+      "url": "https://arxiv.org/abs/2209.14957v2",
+      "title": "Universality for cokernels of random matrix products",
+      "submitted": "2022-09-29",
+      "updated": "2023-11-30",
+      "categories": [
+        "math.PR",
+        "math.CO",
+        "math.NT"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "archive/number-theory-algebra",
+      "also_found_in": [],
+      "reading_rank": 47
+    },
+    {
+      "id": "2612.01694",
+      "version": "2612.01694v1",
+      "url": "https://arxiv.org/abs/2612.01694v1",
+      "title": "Fast and Accurate Correlated Decoding of Quantum Error-Correcting Codes",
+      "submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/error-correction",
+      "also_found_in": [],
+      "reading_rank": 48
+    },
+    {
+      "id": "2612.01970",
+      "version": "2612.01970v1",
+      "url": "https://arxiv.org/abs/2612.01970v1",
+      "title": "Distilling magic states with a two-qubit stabilizer code",
+      "submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/error-correction",
+      "also_found_in": [],
+      "reading_rank": 49
+    },
+    {
+      "id": "2612.02387",
+      "version": "2612.02387v1",
+      "url": "https://arxiv.org/abs/2612.02387v1",
+      "title": "Ideal or classical? An IQP-based test for quantum processors",
+      "submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/error-correction",
+      "also_found_in": [],
+      "reading_rank": 50
+    },
+    {
+      "id": "2612.03446",
+      "version": "2612.03446v1",
+      "url": "https://arxiv.org/abs/2612.03446v1",
+      "title": "Numerical Stability of the Inverse Nonlinear Fast Fourier Transform on $\\mathrm{SU}(2)$",
+      "submitted": "2026-12-02",
+      "updated": "2026-12-02",
+      "categories": [
+        "math.NA",
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/error-correction",
+      "also_found_in": [],
+      "reading_rank": 51
+    },
+    {
+      "id": "2612.04638",
+      "version": "2612.04638v1",
+      "url": "https://arxiv.org/abs/2612.04638v1",
+      "title": "Noise-induced quantum advantage in nonlinear differential equations",
+      "submitted": "2026-12-02",
+      "updated": "2026-12-02",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/quantum-algorithms",
+      "also_found_in": [
+        "recent/error-correction"
+      ],
+      "reading_rank": 52
+    },
+    {
+      "id": "2612.04660",
+      "version": "2612.04660v1",
+      "url": "https://arxiv.org/abs/2612.04660v1",
+      "title": "Many-body symmetry protected bulk-boundary correspondences for Bosonic dynamical matrices",
+      "submitted": "2026-12-02",
+      "updated": "2026-12-02",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/error-correction",
+      "also_found_in": [],
+      "reading_rank": 53
+    },
+    {
+      "id": "2612.04667",
+      "version": "2612.04667v1",
+      "url": "https://arxiv.org/abs/2612.04667v1",
+      "title": "The Computational Reach of Classical Analogues of Hamiltonian Decoded Quantum Interferometry",
+      "submitted": "2026-12-02",
+      "updated": "2026-12-02",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/quantum-algorithms",
+      "also_found_in": [],
+      "reading_rank": 54
+    },
+    {
+      "id": "2612.04815",
+      "version": "2612.04815v1",
+      "url": "https://arxiv.org/abs/2612.04815v1",
+      "title": "Probing the Quantum Nature of Inflation with a Superconducting-Circuit Analogue",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "gr-qc",
+        "cond-mat.supr-con",
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/quantum-algorithms",
+      "also_found_in": [],
+      "reading_rank": 55
+    },
+    {
+      "id": "2612.05025",
+      "version": "2612.05025v1",
+      "url": "https://arxiv.org/abs/2612.05025v1",
+      "title": "Spectral Prioritized Dynamic PDHG",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.OC"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/logic-optimization",
+      "also_found_in": [],
+      "reading_rank": 56
+    },
+    {
+      "id": "2612.05413",
+      "version": "2612.05413v1",
+      "url": "https://arxiv.org/abs/2612.05413v1",
+      "title": "Strongly clear rings and strongly clear matrices over local rings and integral domains",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.RA",
+        "math.AC"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/number-theory-algebra",
+      "also_found_in": [],
+      "reading_rank": 57
+    },
+    {
+      "id": "2612.05438",
+      "version": "2612.05438v1",
+      "url": "https://arxiv.org/abs/2612.05438v1",
+      "title": "Poissonian pair correlations of random subsequences of $\\{ n α\\}$",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.NT",
+        "math.PR"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/number-theory-algebra",
+      "also_found_in": [],
+      "reading_rank": 58
+    },
+    {
+      "id": "2612.05515",
+      "version": "2612.05515v1",
+      "url": "https://arxiv.org/abs/2612.05515v1",
+      "title": "Maximal asymmetric depth of graphs",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.CO",
+        "cs.DM",
+        "math.GR"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/logic-optimization",
+      "also_found_in": [],
+      "reading_rank": 59
+    },
+    {
+      "id": "2612.05568",
+      "version": "2612.05568v1",
+      "url": "https://arxiv.org/abs/2612.05568v1",
+      "title": "Strong uniformity of integral representation zeta functions of forest quivers",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.CO",
+        "math.RA"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/number-theory-algebra",
+      "also_found_in": [],
+      "reading_rank": 60
+    },
+    {
+      "id": "2612.05603",
+      "version": "2612.05603v1",
+      "url": "https://arxiv.org/abs/2612.05603v1",
+      "title": "Stabilizer tensor networks: advantages and limitations",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "quant-ph",
+        "cond-mat.str-el"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/quantum-information",
+      "also_found_in": [],
+      "reading_rank": 61
+    },
+    {
+      "id": "2612.05761",
+      "version": "2612.05761v1",
+      "url": "https://arxiv.org/abs/2612.05761v1",
+      "title": "Sharp quadratic and cubic Turan thresholds for regular partitions",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.CO",
+        "math.NT"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/number-theory-algebra",
+      "also_found_in": [],
+      "reading_rank": 62
+    },
+    {
+      "id": "2612.05824",
+      "version": "2612.05824v1",
+      "url": "https://arxiv.org/abs/2612.05824v1",
+      "title": "The Settle proof assistant: we can formalise every lecture",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.LO"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/logic-optimization",
+      "also_found_in": [],
+      "reading_rank": 63
+    },
+    {
+      "id": "2612.05899",
+      "version": "2612.05899v1",
+      "url": "https://arxiv.org/abs/2612.05899v1",
+      "title": "A categorical relationship between McCarthy algebras and Kleene lattices",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.LO"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/logic-optimization",
+      "also_found_in": [],
+      "reading_rank": 64
+    },
+    {
+      "id": "2612.06058",
+      "version": "2612.06058v1",
+      "url": "https://arxiv.org/abs/2612.06058v1",
+      "title": "Matrices over common meadows",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.RA",
+        "math.AC",
+        "math.LO"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/number-theory-algebra",
+      "also_found_in": [
+        "recent/logic-optimization"
+      ],
+      "reading_rank": 65
+    },
+    {
+      "id": "2612.06102",
+      "version": "2612.06102v1",
+      "url": "https://arxiv.org/abs/2612.06102v1",
+      "title": "Guillotine Cuts for Rectangle Packings and Independent Sets",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "cs.CG",
+        "cs.DM",
+        "cs.DS",
+        "math.CO"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/logic-optimization",
+      "also_found_in": [],
+      "reading_rank": 66
+    },
+    {
+      "id": "2612.06168",
+      "version": "2612.06168v1",
+      "url": "https://arxiv.org/abs/2612.06168v1",
+      "title": "From Qubit Readout to DRBG Seed: A Per-Backend, Held-Out Entropy Account of a Cloud Quantum Randomness Service on Superconducting Hardware",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "proof-method": 2
+      },
+      "reading_priority": 4,
+      "lane": "recent/quantum-information",
+      "also_found_in": [],
+      "reading_rank": 67
+    },
+    {
+      "id": "1804.10217",
+      "version": "1804.10217v1",
+      "url": "https://arxiv.org/abs/1804.10217v1",
+      "title": "Cluster Truncated Wigner Approximation in Strongly Interacting Systems",
+      "submitted": "2018-04-26",
+      "updated": "2018-04-26",
+      "categories": [
+        "quant-ph",
+        "cond-mat.quant-gas"
+      ],
+      "reading_signals": {
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 3,
+      "lane": "archive/quantum-information",
+      "also_found_in": [],
+      "reading_rank": 68
+    },
+    {
+      "id": "1804.11236",
+      "version": "1804.11236v4",
+      "url": "https://arxiv.org/abs/1804.11236v4",
+      "title": "Unwinding Short-Range Entanglement",
+      "submitted": "2018-04-30",
+      "updated": "2018-09-05",
+      "categories": [
+        "quant-ph",
+        "cond-mat.str-el",
+        "hep-th"
+      ],
+      "reading_signals": {
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 3,
+      "lane": "archive/quantum-information",
+      "also_found_in": [],
+      "reading_rank": 69
+    },
+    {
+      "id": "2007.09713",
+      "version": "2007.09713v1",
+      "url": "https://arxiv.org/abs/2007.09713v1",
+      "title": "Optimal verification of stabilizer states",
+      "submitted": "2020-07-19",
+      "updated": "2020-07-19",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 3,
+      "lane": "editorial/watchlist",
+      "also_found_in": [],
+      "reading_rank": 70
+    },
+    {
+      "id": "2612.05104",
+      "version": "2612.05104v1",
+      "url": "https://arxiv.org/abs/2612.05104v1",
+      "title": "A Restricted Primorial Criterion Equivalent to the Riemann Hypothesis",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.NT"
+      ],
+      "reading_signals": {
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 3,
+      "lane": "recent/number-theory-algebra",
+      "also_found_in": [],
+      "reading_rank": 71
+    },
+    {
+      "id": "2612.05109",
+      "version": "2612.05109v1",
+      "url": "https://arxiv.org/abs/2612.05109v1",
+      "title": "Computation of global fundamental classes",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.NT"
+      ],
+      "reading_signals": {
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 3,
+      "lane": "recent/number-theory-algebra",
+      "also_found_in": [],
+      "reading_rank": 72
+    },
+    {
+      "id": "2612.05122",
+      "version": "2612.05122v1",
+      "url": "https://arxiv.org/abs/2612.05122v1",
+      "title": "A new subspace minimization conjugate gradient method with an adaptive initial stepsize strategy for vector optimization",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.OC"
+      ],
+      "reading_signals": {
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 3,
+      "lane": "recent/logic-optimization",
+      "also_found_in": [],
+      "reading_rank": 73
+    },
+    {
+      "id": "2612.05328",
+      "version": "2612.05328v1",
+      "url": "https://arxiv.org/abs/2612.05328v1",
+      "title": "Quantum fluctuations in $p$-adic valued path integrals",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math-ph",
+        "math.NT"
+      ],
+      "reading_signals": {
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 3,
+      "lane": "recent/number-theory-algebra",
+      "also_found_in": [],
+      "reading_rank": 74
+    },
+    {
+      "id": "2612.05457",
+      "version": "2612.05457v1",
+      "url": "https://arxiv.org/abs/2612.05457v1",
+      "title": "From Prime Sums to Gram Determinants: Worked Examples in a Theta-Lift Approach to Dirichlet GRH",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "math.NT",
+        "math.HO"
+      ],
+      "reading_signals": {
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 3,
+      "lane": "recent/number-theory-algebra",
+      "also_found_in": [],
+      "reading_rank": 75
+    },
+    {
+      "id": "2612.05547",
+      "version": "2612.05547v1",
+      "url": "https://arxiv.org/abs/2612.05547v1",
+      "title": "Reading Orientation from Quantum Subspace Encodings",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "quant-ph",
+        "cs.LG"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 3,
+      "lane": "recent/quantum-information",
+      "also_found_in": [],
+      "reading_rank": 76
+    },
+    {
+      "id": "2612.05602",
+      "version": "2612.05602v1",
+      "url": "https://arxiv.org/abs/2612.05602v1",
+      "title": "Non-Hausdorff Topologies for Quantum Non-Individuality: Clouds and Quasi-Sets",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "quant-ph",
+        "math.GN"
+      ],
+      "reading_signals": {
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 3,
+      "lane": "recent/quantum-information",
+      "also_found_in": [],
+      "reading_rank": 77
+    },
+    {
+      "id": "2612.05614",
+      "version": "2612.05614v1",
+      "url": "https://arxiv.org/abs/2612.05614v1",
+      "title": "Discriminative Scaling of Quantum Criticality from Competing Phase Descriptions",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "formal-objects": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 3,
+      "lane": "recent/quantum-information",
+      "also_found_in": [],
+      "reading_rank": 78
+    },
+    {
+      "id": "2612.05730",
+      "version": "2612.05730v1",
+      "url": "https://arxiv.org/abs/2612.05730v1",
+      "title": "Perfect Secrecy under Quantum Key Reuse: Copy Thresholds, Onset, and Noise",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "quant-ph",
+        "cs.IT"
+      ],
+      "reading_signals": {
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 3,
+      "lane": "recent/quantum-information",
+      "also_found_in": [],
+      "reading_rank": 79
+    },
+    {
+      "id": "2612.05798",
+      "version": "2612.05798v1",
+      "url": "https://arxiv.org/abs/2612.05798v1",
+      "title": "Thermal phases distinguished by information composition",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "quant-ph",
+        "cond-mat.other",
+        "cond-mat.stat-mech",
+        "cond-mat.str-el",
+        "hep-th"
+      ],
+      "reading_signals": {
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 3,
+      "lane": "recent/quantum-information",
+      "also_found_in": [],
+      "reading_rank": 80
+    },
+    {
+      "id": "2612.05841",
+      "version": "2612.05841v1",
+      "url": "https://arxiv.org/abs/2612.05841v1",
+      "title": "Leggett inequality is violated by a two-qubit pure state if and only if its concurrence is larger than 0.8960",
+      "submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "categories": [
+        "quant-ph"
+      ],
+      "reading_signals": {
+        "proof-method": 2,
+        "finite-witness": 1
+      },
+      "reading_priority": 3,
+      "lane": "recent/quantum-information",
+      "also_found_in": [],
+      "reading_rank": 81
+    }
+  ]
+}
