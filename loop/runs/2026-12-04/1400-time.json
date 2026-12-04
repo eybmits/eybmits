@@ -1,0 +1,32 @@
+{
+  "slot": "2026-12-04/1400",
+  "blocks": [
+    {
+      "start": "2026-12-04T13:01:43+00:00",
+      "end": "2026-12-04T13:11:48+00:00",
+      "evidence": "Derived and enumerated the local protected-support model for all 216 two-per-tube orders. Independently checked cap-and-smooth at a degree-two boundary and reviewed the unbounded protected-path obstruction."
+    },
+    {
+      "start": "2026-12-04T13:11:48+00:00",
+      "end": "2026-12-04T13:24:54+00:00",
+      "evidence": "Proved the two-tube decomposition via circular parity rounding and private annular collars, checked its four-edge obstruction with all tubes present, and compiled the integer parity-walk and rank-compression arithmetic in Lean 4.35.0. Exhaustive protected-support comparisons found the first fully occupied size-seven failures of the cap-three strengthening."
+    },
+    {
+      "start": "2026-12-04T13:24:54+00:00",
+      "end": "2026-12-04T13:39:47+00:00",
+      "evidence": "Derived a disjunction-free sum/difference formula for each same-tube multiplicity and verified it in Lean. Exhaustively compared all fully occupied seven-edge signatures, then certified every exceptional cap-three support by product-weight pivot exchanges. Derived and challenged a degree-three star–triangle relaxation."
+    },
+    {
+      "start": "2026-12-04T13:39:47+00:00",
+      "end": "2026-12-04T13:51:59+00:00",
+      "evidence": "Independently audited canonical minimal intersections and the split crossing-graph reduction. Isolated an eight-edge failure of direct single-pivot rounding, verified explicit shift witnesses and a four-case scalar inequality, then found local moves decreasing excess multiplicity. Compiled mathematical derivations and independently cross-checked the seven-edge classification."
+    },
+    {
+      "start": "2026-12-04T13:52:00+00:00",
+      "end": "2026-12-04T14:01:50+00:00",
+      "evidence": "Lean checked the complete eight-edge cost comparisons and descent tree. Independently verified the singleton-weight lower envelope at both interior breakpoints and a strict intermediate point with MaxSAT and exact weighted support enumeration. Replayed all final small-core and two-tube checks."
+    }
+  ],
+  "started": null,
+  "problem": "three-hole-crossings"
+}
