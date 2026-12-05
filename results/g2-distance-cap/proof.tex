@@ -1,0 +1,90 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,mathtools,amssymb,booktabs}
+\usepackage[left=23mm,right=23mm,top=21mm,bottom=19mm,headheight=14pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{203B49}\definecolor{muted}{HTML}{516774}
+\usepackage[colorlinks=true,urlcolor=muted,pdftitle={The sharp distance cap for G2 symmetry sectors}]{hyperref}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\footnotesize\color{muted}Proofs in Passing}
+\fancyhead[R]{\footnotesize\color{muted}5 December 2026}
+\fancyfoot[C]{\footnotesize\color{muted}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\newcommand{\parthead}[1]{\par\medskip{\large\bfseries\color{ink}#1}\par\smallskip}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\cl}{\mathrm{cl}}
+\newcommand{\g}{\mathfrak g_2}
+\newcommand{\PSL}{\mathrm{PSL}}\newcommand{\PGL}{\mathrm{PGL}}\newcommand{\PSU}{\mathrm{PSU}}
+\begin{document}
+{\LARGE\bfseries\color{ink}The sharp distance cap for \(G_2\) symmetry sectors\par}
+\smallskip
+Jan Jakob asked whether a finite symmetry of compact \(G_2\) can give a limiting collective-error distance above four. His Proposition B.5 exhibited a symmetry attaining four. We prove that four is optimal and identify two further groups attaining it.
+
+\parthead{The invariant that determines distance}
+Let \(G\) be compact \(G_2\), \(V=\operatorname{Im}\mathbb O\) its natural real seven-dimensional representation, and \(W=\g\) its real adjoint representation. Identify \(W\) and its dual by the negative Killing form, with squared norm \(q\). For a subgroup \(K\), write \(h_j(K)=\dim(\Sym^j W^*)^K\). The first degree at which \(K\) fixes an extra polynomial is
+\[
+  d_{\cl}(K)=\min\{j\ge1:h_j(K)>h_j(G)\}.
+\]
+Chevalley restriction identifies the adjoint invariants with those of the Weyl group, the dihedral reflection group of order twelve. Its basic degrees are two and six. In degrees one through four the dimensions are therefore \((0,1,0,1)\), with \(q\) and \(q^2\) spanning the even degrees.
+
+\textbf{Theorem.} \(\displaystyle D(\g)=\max_{K\le G,\,K\ \mathrm{finite}}d_{\cl}(K)=4.\)
+For each fixed finite \(K\), regular dominant integral weight \(\lambda\), and one-dimensional character of \(K\), Jakob's Theorem 4.11 identifies the distance in \(V_{N\lambda}\) with \(d_{\cl}(K)\) for all sufficiently large admissible \(N\). In a sector attaining four, every collective error of degree at most three is detectable, and some degree-four error has nonscalar compression to the sector. The threshold may depend on the fixed data.
+
+\parthead{Two families of subgroups}
+\textit{Reducible natural representation.}
+If \(V\) is reducible under \(K\), take a nonzero invariant real subspace \(U\) of dimension \(r\le3\), using the orthogonal complement if necessary. Its stabilizer \(H\) in \(G\) is proper since \(G\) acts irreducibly on \(V\). The orbit of \(U\) lies in \(\mathrm{Gr}_r(\mathbb R^7)\), so \(\dim H\ge14-r(7-r)\ge2\). Since \(G\) is connected, \(0\ne\mathfrak h\subsetneq W\). Its orthogonal projection gives the \(K\)-invariant quadratic \(X\mapsto\|P_{\mathfrak h}X\|^2\), which takes both zero and one on the unit sphere. Hence \(d_{\cl}(K)\le2\). An irreducible real representation of odd dimension is absolutely irreducible, so the complexification of \(V\) is irreducible in all remaining cases.
+
+\textit{An elementary abelian normal subgroup.}
+Suppose \(E\cong(C_2)^3\) is normal in \(K\). For a nonidentity involution, the torus weights \(1,z^{\pm1},u^{\pm1},(z/u)^{\pm1}\) on \(V\) give three positive and four negative eigenvalues. Since \(\Lambda^2V=V\oplus W\), its adjoint trace is \(((-1)^2-7)/2-(-1)=-2\). Character orthogonality on \(E\) gives multiplicity \((14-14)/8=0\) for the trivial character and \((14+2)/8=2\) for each other character. The seven real character planes \(W_\eta\) are orthogonal and permuted by \(K\). Thus
+\[
+ F(X)=\sum_{\eta\ne1}\|P_{W_\eta}X\|^4
+\]
+is \(K\)-invariant. It equals one on a unit vector in one plane and one half on the normalized sum of unit vectors from two different planes. Hence \(F\) is independent of \(q^2\), so \(d_{\cl}(K)\le4\).
+
+\newpage
+\parthead{The remaining irreducible groups}
+Cohen and Wales classify finite subgroups by their action on \(V_\mathbb C\). In the irreducible imprimitive case, their theorem on p.~448 gives a normal \((C_2)^3\) or an image isomorphic to \(\PSL_2(7)\). In the primitive case their theorem on p.~449 gives precisely the five group types in the bottom five rows below. Consequently the two families on page one and these six types exhaust all finite subgroups. The order-1344 row records Jakob's imprimitive witness as a separate check.
+
+\begin{center}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Symmetry & Order & \(h_1\) & \(h_2\) & \(h_3\) & \(h_4\) & \(d_{\cl}\)\\
+\midrule
+\(2^3\!\cdot\!\mathrm{L}_3(2)\) & 1,344 & 0 & 1 & 0 & 4 & 4\\
+\(\PSL_2(7)\) & 168 & 0 & 2 & 3 & 19 & 2\\
+\midrule
+\(\PGL_2(7)\) & 336 & 0 & 2 & 0 & 13 & 2\\
+\(\PSL_2(8)\) & 504 & 0 & 2 & 0 & 10 & 2\\
+\(\PSL_2(13)\) & 1,092 & 0 & 1 & 0 & 5 & 4\\
+\(\PSU_3(3)\) & 6,048 & 0 & 1 & 1 & 2 & 3\\
+\(G_2(2)\) & 12,096 & 0 & 1 & 0 & 2 & 4\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textit{Derivation of the entries.}
+For each class representative \(g\), let \(t_i=\operatorname{tr}(g^i\mid W)\). Put \(b_0(g)=1\). The symmetric-power identity and the averaging projection give
+\[
+ j\, b_j(g)=\sum_{i=1}^{j}t_i b_{j-i}(g),\qquad
+ h_j(K)=\frac1{|K|}\sum_{[g]}|[g]|\, b_j(g).
+\]
+The first calculation uses the torus class counts of Evans and Pugh, §§4.1--4.7. For coordinates \((z,u)\) the multiset of adjoint eigenvalues consists of two ones and the six quantities \(z,u,z/u,zu,z^2/u,z/u^2\) with their inverses. Expanding \(\prod_{\alpha}(1-\alpha t)^{-1}\) through \(t^4\) gives the same \(b_j\). The normalized cyclotomic field trace can be taken after expansion because the final class average is an integer. For example, the degree-four numerator for \(G_2(2)\), grouping equal values and dropping zero terms, is
+\[
+ 2380+315(44)-672(5)+56(85)+756(4)+504(5)-2016+3024
+ =24\,192.
+\]
+The quotient by \(12\,096\) is two. Thus one quartic is independent of \(q^2\).
+
+A second calculation uses the GAP Character Table Library. Every irreducible natural seven is faithful, self-dual and has determinant one. Enumerate every character \(\chi\) satisfying these necessary conditions and form
+\[
+  t_1(g)=\tfrac12\bigl(\chi(g)^2-\chi(g^2)\bigr)-\chi(g).
+\]
+Discard candidates with a negative irreducible multiplicity in this virtual adjoint. Every remaining candidate for a given group gives its displayed row. This covers alternate descriptions of its embedding. All groups in the table have an extra invariant by degree four. Both \(\PSL_2(13)\) and \(G_2(2)\) first acquire one in degree four, giving the matching lower bound. \hfill\(\square\)
+
+\smallskip
+{\footnotesize
+\href{https://arxiv.org/html/2612.02314v1\#S8}{J. Jakob, arXiv:2612.02314v1}, §8, Thm.~4.11 and Prop.~B.5.\quad
+\href{https://doi.org/10.1080/00927878308822857}{A. M. Cohen and D. B. Wales, \emph{Finite subgroups of \(G_2(\mathbb C)\)}} (1983), pp.~446--449.\quad
+\href{https://arxiv.org/abs/1404.1866v4}{D. E. Evans and M. Pugh, \emph{Spectral Measures for \(G_2\) II}}, §§2, 4.\quad
+\href{https://github.com/eybmits/eybmits/tree/proofs-in-passing/results/g2-distance-cap}{Exact calculations and Lean certificate}.}
+\end{document}
