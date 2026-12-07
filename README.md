@@ -15,15 +15,21 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 ## Conjectures and open problems resolved along the way
 
-[![Proofs in Passing — open the collection](https://raw.githubusercontent.com/eybmits/eybmits/proofs-in-passing/assets/proofs-in-passing.png)](https://github.com/eybmits/eybmits/tree/proofs-in-passing#readme)
+[![Proofs in Passing — open the collection](https://raw.githubusercontent.com/eybmits/proofs-in-passing/main/assets/proofs-in-passing.png)](https://github.com/eybmits/proofs-in-passing#readme)
 
-While working on larger projects, I sometimes find a counterexample to a conjecture or an algorithm that settles an open question. Some of these results are too narrow for a paper of their own. I collect them in [**Proofs in Passing**](https://github.com/eybmits/eybmits/tree/proofs-in-passing#readme) so the next person who runs into the same question can find the proof and use it.
+While working on larger projects, I sometimes find a counterexample to a conjecture or an algorithm that settles an open question. Some of these results are too narrow for a paper of their own. I collect them in [**Proofs in Passing**](https://github.com/eybmits/proofs-in-passing#readme) so the next person who runs into the same question can find the proof and use it.
+
+## Short papers and research notes
+
+[![Research Marginalia — open the archive](https://raw.githubusercontent.com/eybmits/research-marginalia/main/assets/research-marginalia.png)](https://github.com/eybmits/research-marginalia#readme)
+
+I publish short papers from the exploratory stages of my research in **Research Marginalia**. The archive brings together pilot studies, benchmarks, methods, and negative results with the evidence needed to understand what each study found.
 
 ## Open Research
 
 | Paper | Main insight | Venue / status |
 |---|---|---|
-| [Sampling the Excess: Faster Quantum Algorithms for Pigeonhole Equal Subset Sum](https://github.com/eybmits/eybmits/blob/main/papers/sampling-the-excess.pdf) <br>Markus Baumann and Claudia Linnhoff-Popien | A quantum algorithm can find the sum two subsets share before finding either subset. Classical tables then recover the pair. | **ICALP 2027** · planned submission |
+| [Sampling the Excess: Faster Quantum Algorithms for Pigeonhole Equal Subset Sum](https://github.com/eybmits/eybmits/blob/main/papers/sampling-the-excess.pdf) | A quantum algorithm can find the sum two subsets share before finding either subset. Classical tables then recover the pair. | **ICALP 2027** · planned submission |
 | [Parity Supervision as a Driver of Generalization in Quantum Generative Modeling](https://arxiv.org/abs/2605.10258) | Training on correlations among bits helped a quantum generator discover unseen high-value states when those correlations matched the structure of the data. | ✓ [QCE ’26](https://qce.quantum.ieee.org/2026/ "Accepted at IEEE QCE 2026, QGDD technical papers") [🏆 2nd](https://qce.quantum.ieee.org/2026/wp-content/uploads/sites/13/2026/08/QCE26-Best-Papers-v19.pdf "Best Paper Award — 2nd place, QGDD track") |
 | [Symmetry Alone Is Not an Ansatz: Task-Aligned Interactions in Equivariant Quantum Circuits](https://arxiv.org/abs/2606.20316) | Even when a circuit respects the symmetries of a tic-tac-toe board, it learns better when its gates connect the squares that form winning lines. | ✓ [QCE ’26 workshop](https://qce.quantum.ieee.org/2026/ "Accepted at IEEE QCE 2026, 4th International Workshop on Quantum Machine Learning: From Research to Practice") |
 | [Where a Quantum Reservoir Works: A Transferable Operating Band](https://arxiv.org/abs/2606.13284) | A simple memory test can identify useful reservoir settings before training begins, and the same range of settings works across forecasting tasks. | ✓ [QCE ’26 workshop](https://qce.quantum.ieee.org/2026/ "Accepted at IEEE QCE 2026, 4th International Workshop on Quantum Machine Learning: From Research to Practice") |
