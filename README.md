@@ -23,7 +23,7 @@ While working on larger projects, I sometimes find a counterexample to a conject
 
 [![Research Marginalia — open the archive](https://raw.githubusercontent.com/eybmits/research-marginalia/main/assets/research-marginalia.png)](https://github.com/eybmits/research-marginalia#readme)
 
-In **Research Marginalia**, I share work from projects I’ve set aside, including pilot studies, benchmarks, methods, and negative results. Some of these projects could form the basis of full papers with further work. I’ve documented the findings so others can use them or pick up where I left off.
+In [**Research Marginalia**](https://github.com/eybmits/research-marginalia#readme), I share work from projects I’ve set aside, including pilot studies, benchmarks, methods, and negative results. Some of these projects could form the basis of full papers with further work. I’ve documented the findings so others can use them or pick up where I left off. [Browse the papers](https://github.com/eybmits/research-marginalia/tree/main/papers#readme).
 
 ## Open Research
 
