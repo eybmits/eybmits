@@ -1,0 +1,43 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,mathtools,amssymb}
+\usepackage[left=22mm,right=22mm,top=21mm,bottom=20mm,headheight=14pt]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{203B49}\definecolor{muted}{HTML}{496070}
+\usepackage[colorlinks=true,urlcolor=muted,pdftitle={One-parameter families of submodules are pencils}]{hyperref}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\footnotesize\color{muted}Proofs in Passing}
+\fancyhead[R]{\footnotesize\color{muted}10 December 2026}
+\fancyfoot[C]{\footnotesize\color{muted}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\head}[1]{\par\medskip{\large\bfseries\color{ink}#1}\par\smallskip}
+\newcommand{\Gr}{\operatorname{Gr}}
+\begin{document}
+{\LARGE\bfseries\color{ink}One-parameter families of submodules are pencils\par}
+\smallskip
+Fix a finite-dimensional module \(M\) over a finite-dimensional local \(k\)-algebra \(A\), where \(k\) is algebraically closed. Write \(J\) for the radical and assume \(A/J=k\). Let \(X_r\subseteq\Gr(r,M)\) be the reduced variety of \(r\)-dimensional submodules. Konyshev calls \(M\) \emph{one-parameter} if \(\dim X_r\le1\) in every rank. His Conjecture~1 asks for a finite description of all submodules in that case.
+
+\textbf{Theorem.} Every irreducible curve component of \(X_r\) is a projective line in its Plücker embedding. For a one-parameter module, finitely many intervals \([H,L]\) with \(\dim(L/H)=2\), together with finitely many exceptional submodules, cover the whole submodule lattice. This proves \href{https://arxiv.org/html/2612.14763v1\#S2}{Konyshev's Conjecture~1}.
+
+\head{A line through a given submodule}
+Take two distinct points \(U,V\in X_r\), and set \(I=U\cap V\). Since \(J\) is nilpotent, the nonzero module \(U/I\) has a nonzero quotient by its radical. Thus \(I+JU\subsetneq U\). Choose a vector hyperplane \(H\subset U\) containing \(I+JU\). The last nonzero radical power of \(V/I\) is annihilated by \(J\), so there is \(v\in V\setminus I\) with \(Jv\subseteq I\). Then \(v\notin U\), and
+\[
+       L=U+kv,\qquad \dim(L/H)=2,\qquad JL=JU+Jv\subseteq H.
+\]
+The radical sends every intermediate subspace into \(H\), and scalars preserve it. Since \(A=k\,1+J\), all those subspaces are submodules. The intermediate \(r\)-planes form one full projective line through \(U\). Indeed, choose a basis of \(H\) with exterior product \(h\) (take \(h=1\) if \(H=0\)), and let \(u\) span a complement of \(H\) in \(U\). The Plücker coordinates of the pencil are
+\[
+                 [\,a(h\wedge u)+b(h\wedge v)\,],\qquad [a:b]\in\mathbb P^1.
+\]
+The two displayed exterior vectors are independent because \(u,v\) are independent modulo \(H\).
+
+\head{Why the line fills a curve component}
+Let \(C\) be a one-dimensional irreducible component of \(X_r\). Choose a closed point \(U\in C\) outside the finitely many other components and a different point \(V\in C\). The constructed line is closed and irreducible, so it lies in a single component of \(X_r\). Only \(C\) contains \(U\). A proper closed subset of an irreducible curve has dimension zero, hence the line equals \(C\). Under the one-parameter assumption each remaining component is a point. There are finitely many components in finitely many ranks, giving the asserted cover. \hfill\(\square\)
+
+\textbf{Shortest chains.} The same exchange gives a line from \(U\) to \(U'=H+kv\) with \(U'\cap V=I+kv\). Repeating reaches \(V\) in \(r-\dim(U\cap V)\) lines. This is the rank-layer distance formula for modular lattices, applied here to chains of actual Plücker lines. It is optimal since consecutive distinct points on a Grassmannian line meet in codimension one, so each step can increase the intersection dimension with \(V\) by at most one.
+
+\vfill
+{\footnotesize
+\href{https://arxiv.org/html/2612.14763v1\#S2}{V. Konyshev, \emph{1-Parameter Modules over Finite-Dimensional Local Algebras}}, §2, Lemma~1 and Conjecture~1 (2026).
+For the rank-layer metric see \href{https://arxiv.org/html/2611.37094v1\#S4.SS4}{J. Heitzig, \emph{Counting distributive and modular lattices with a frontier transfer matrix}}, Lemma~4.6 (2026). For rational connectedness in the radical-square-zero case see \href{https://arxiv.org/abs/1305.4003}{C. M. Ringel, \emph{Quiver Grassmannians and Auslander varieties for wild algebras}}, §4 (2013).
+\href{https://github.com/eybmits/eybmits/tree/proofs-in-passing/results/submodule-pencils}{Lean certificate and source files}.}
+\end{document}
