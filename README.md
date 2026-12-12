@@ -13,6 +13,12 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 - **AI for science** — How can we use AI to tackle science’s hardest open problems and make discoveries with lasting impact?
 - **Quantum reservoir computing** — On which tasks can quantum reservoirs outperform the best classical methods, and what properties of quantum dynamics could give them that advantage?
 
+## Tackling 100 open problems with AI
+
+[![100 Big but Tractable Open Problems — view the project](https://raw.githubusercontent.com/eybmits/100-big-but-tractable-open-problems/main/assets/100-open-problems.png)](https://github.com/eybmits/100-big-but-tractable-open-problems#readme)
+
+In [**100 Big but Tractable Open Problems**](https://github.com/eybmits/100-big-but-tractable-open-problems#readme), I’ve collected 100 questions I want to solve, from the Erdős–Straus conjecture to the quantum capacity of a noisy channel. I’m exploring how to [coordinate AI agents](https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/RESEARCH.md) to develop proofs, look for counterexamples and check each other’s reasoning. The [problem tracker](https://github.com/eybmits/100-big-but-tractable-open-problems#all-100-problems) shows which questions remain open, which have been resolved and exactly what [Lean has verified](https://github.com/eybmits/100-big-but-tractable-open-problems/tree/main/lean#readme).
+
 ## Conjectures and open problems resolved along the way
 
 [![Proofs in Passing — open the collection](https://raw.githubusercontent.com/eybmits/proofs-in-passing/main/assets/proofs-in-passing.png)](https://github.com/eybmits/proofs-in-passing#readme)
