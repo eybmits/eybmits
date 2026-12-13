@@ -17,19 +17,21 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 [![100 Big but Tractable Open Problems — view the project](https://raw.githubusercontent.com/eybmits/100-big-but-tractable-open-problems/main/assets/100-open-problems.png)](https://github.com/eybmits/100-big-but-tractable-open-problems#readme)
 
-In [**100 Big but Tractable Open Problems**](https://github.com/eybmits/100-big-but-tractable-open-problems#readme), I’ve collected 100 questions I want to solve, from the Erdős–Straus conjecture to the quantum capacity of a noisy channel. I’m exploring how to [coordinate AI agents](https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/RESEARCH.md) to develop proofs, look for counterexamples and check each other’s reasoning. The [problem tracker](https://github.com/eybmits/100-big-but-tractable-open-problems#all-100-problems) shows which questions remain open, which have been resolved and exactly what [Lean has verified](https://github.com/eybmits/100-big-but-tractable-open-problems/tree/main/lean#readme).
+I’ve gathered [100 open problems](https://github.com/eybmits/100-big-but-tractable-open-problems#readme) ranging from the Erdős–Straus conjecture to questions about quantum communication. I’m exploring how [teams of AI agents](https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/RESEARCH.md) can develop proofs, find counterexamples and check each other’s reasoning.
 
-## Conjectures and open problems resolved along the way
+[Problem tracker](https://github.com/eybmits/100-big-but-tractable-open-problems#all-100-problems) · [Lean verification](https://github.com/eybmits/100-big-but-tractable-open-problems/tree/main/lean#readme)
+
+## Problems solved along the way
 
 [![Proofs in Passing — open the collection](https://raw.githubusercontent.com/eybmits/proofs-in-passing/main/assets/proofs-in-passing.png)](https://github.com/eybmits/proofs-in-passing#readme)
 
-While working on larger projects, I sometimes find a counterexample to a conjecture or an algorithm that settles an open question. Some of these results are too narrow for a paper of their own. I collect them in [**Proofs in Passing**](https://github.com/eybmits/proofs-in-passing#readme) so the next person who runs into the same question can find the proof and use it.
+Sometimes a question that comes up in a larger project has a short proof or a surprising counterexample. I collect these results in [**Proofs in Passing**](https://github.com/eybmits/proofs-in-passing#readme).
 
 ## Short papers and research notes
 
 [![Research Marginalia — open the archive](https://raw.githubusercontent.com/eybmits/research-marginalia/main/assets/research-marginalia.png)](https://github.com/eybmits/research-marginalia#readme)
 
-In [**Research Marginalia**](https://github.com/eybmits/research-marginalia#readme), I share work from projects I’ve set aside, including pilot studies, benchmarks, methods, and negative results. Some of these projects could form the basis of full papers with further work. I’ve documented the findings so others can use them or pick up where I left off. [Browse the papers](https://github.com/eybmits/research-marginalia/tree/main/papers#readme).
+In [**Research Marginalia**](https://github.com/eybmits/research-marginalia#readme), I share pilot studies, benchmarks and negative results from projects I’ve set aside. I’ve included enough detail for others to pick up where I left off. [Browse the papers](https://github.com/eybmits/research-marginalia/tree/main/papers#readme).
 
 ## Open Research
 
