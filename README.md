@@ -19,8 +19,6 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 I’ve gathered [100 open problems](https://github.com/eybmits/100-big-but-tractable-open-problems#readme) ranging from the Erdős–Straus conjecture to questions about quantum communication. I’m exploring how [teams of AI agents](https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/RESEARCH.md) can develop proofs, find counterexamples and check each other’s reasoning.
 
-[Problem tracker](https://github.com/eybmits/100-big-but-tractable-open-problems#all-100-problems) · [Lean verification](https://github.com/eybmits/100-big-but-tractable-open-problems/tree/main/lean#readme)
-
 ## Problems solved along the way
 
 [![Proofs in Passing — open the collection](https://raw.githubusercontent.com/eybmits/proofs-in-passing/main/assets/proofs-in-passing.png)](https://github.com/eybmits/proofs-in-passing#readme)
