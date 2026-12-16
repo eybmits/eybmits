@@ -6,9 +6,9 @@ How much can we learn from a short quantum message? And when searching for two o
 
 ## Hidden Matching
 
-**[The Limits of Quantum Information Reuse: Tight Direct Sums for Hidden Matching](hidden-matching.pdf)**
+**[The Limits of Quantum Information Reuse: Tight Direct Sums for Hidden Matching](https://arxiv.org/abs/2612.17560)**
 
-Markus Baumann · 16 pages · Submitted to [arXiv](https://arxiv.org/abs/2612.17560) on 10 December 2026
+Markus Baumann · 16 pages · [arXiv](https://arxiv.org/abs/2612.17560) · [Repository](https://github.com/eybmits/hidden-matching)
 
 Alice holds a string of $N$ bits. Bob has a way of pairing up the positions. Alice sends a single message without seeing Bob’s pairs. Bob gets to choose one of his pairs and must say whether its bits agree.
 
