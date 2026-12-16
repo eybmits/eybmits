@@ -18,7 +18,7 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 <table>
 <tr>
 <td width="40%"><a href="https://github.com/eybmits/100-big-but-tractable-open-problems"><img src="https://raw.githubusercontent.com/eybmits/100-big-but-tractable-open-problems/main/assets/100-open-problems.png" alt="100 Big but Tractable Open Problems" width="100%"></a></td>
-<td>What can scientists discover using only publicly available AI models? Across <a href="https://github.com/eybmits/100-big-but-tractable-open-problems">100 important open problems</a>, I study how best to coordinate <a href="https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/RESEARCH.md">teams of AI agents</a> to develop proofs, find counterexamples and spot gaps in each other’s reasoning.</td>
+<td>How much progress can scientists make on <a href="https://github.com/eybmits/100-big-but-tractable-open-problems">100 important open problems</a> using only publicly available AI models? I study how best to coordinate <a href="https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/RESEARCH.md">teams of AI agents</a> and <a href="https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/research/README.md">share the results</a> so other researchers can test and refine the methods.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/eybmits/proofs-in-passing"><img src="https://raw.githubusercontent.com/eybmits/proofs-in-passing/main/assets/proofs-in-passing.png" alt="Proofs in Passing" width="100%"></a></td>
