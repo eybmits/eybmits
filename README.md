@@ -15,20 +15,13 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 ## Research with AI
 
-<table>
-<tr>
-<td width="40%"><a href="https://github.com/eybmits/100-big-but-tractable-open-problems"><img src="https://raw.githubusercontent.com/eybmits/100-big-but-tractable-open-problems/main/assets/100-open-problems.png" alt="100 Big but Tractable Open Problems" width="100%"></a></td>
-<td>I study how science itself can be accelerated with publicly available AI. By tackling <a href="https://github.com/eybmits/100-big-but-tractable-open-problems">100 challenging and important open problems</a>, I aim to advance our understanding of both <a href="https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/research/README.md">the problems themselves</a> and <a href="https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/RESEARCH.md">how researchers can use AI to solve them</a>.</td>
-</tr>
-<tr>
-<td><a href="https://github.com/eybmits/proofs-in-passing"><img src="https://raw.githubusercontent.com/eybmits/proofs-in-passing/main/assets/proofs-in-passing.png" alt="Proofs in Passing" width="100%"></a></td>
-<td><a href="https://github.com/eybmits/proofs-in-passing">Proofs in Passing</a> collects theorems and proofs we discovered while working on other problems.</td>
-</tr>
-<tr>
-<td><a href="https://github.com/eybmits/research-marginalia"><img src="https://raw.githubusercontent.com/eybmits/research-marginalia/main/assets/research-marginalia.png" alt="Research Marginalia" width="100%"></a></td>
-<td><a href="https://github.com/eybmits/research-marginalia/tree/main/papers#readme">Research Marginalia</a> brings together studies that could become papers in their own right. We share them as short notes so others can pick up where we left off.</td>
-</tr>
-</table>
+<p align="center"><a href="https://github.com/eybmits/100-big-but-tractable-open-problems"><img src="https://raw.githubusercontent.com/eybmits/100-big-but-tractable-open-problems/main/assets/100-open-problems.png" alt="100 Big but Tractable Open Problems" width="32%"></a> <a href="https://github.com/eybmits/proofs-in-passing"><img src="https://raw.githubusercontent.com/eybmits/proofs-in-passing/main/assets/proofs-in-passing.png" alt="Proofs in Passing" width="32%"></a> <a href="https://github.com/eybmits/research-marginalia"><img src="https://raw.githubusercontent.com/eybmits/research-marginalia/main/assets/research-marginalia.png" alt="Research Marginalia" width="32%"></a></p>
+
+<p>I study how science itself can be accelerated with publicly available AI. By tackling <a href="https://github.com/eybmits/100-big-but-tractable-open-problems">100 challenging and important open problems</a>, I aim to advance our understanding of both the problems themselves and how researchers can use AI to solve them.<br><a href="https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/research/README.md">Daily reports</a> · <a href="https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/RESEARCH.md">Research methods</a></p>
+
+<p><a href="https://github.com/eybmits/proofs-in-passing">Proofs in Passing</a> collects theorems and proofs we discovered while working on other problems.</p>
+
+<p><a href="https://github.com/eybmits/research-marginalia/tree/main/papers#readme">Research Marginalia</a> brings together studies that could become papers in their own right. We share them as short notes so others can pick up where we left off.</p>
 
 ## Open Research
 
