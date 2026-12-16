@@ -10,7 +10,7 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 ## What I’m currently working on
 
-- **AI for science** — How can we use AI to tackle science’s hardest open problems and make discoveries with lasting impact?
+- **AI for science** — I use AI to accelerate scientific discovery and explore how it can fundamentally improve the way we do science.
 - **Quantum computation and information** — Where can quantum mechanics lead to breakthroughs in how we compute, communicate and protect information?
 
 ## Research with AI
