@@ -52,6 +52,6 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 | Resource | What you’ll find |
 |---|---|
-| [Research website](https://github.com/eybmits/research-website) | I share [selected papers and their code](https://markus-baumann.github.io/) alongside [essays on learning and problem solving](https://markus-baumann.github.io/posts/). |
+| [Personal website](https://markus-baumann.github.io/) | Who I am and what I’m working on now, with my latest papers and their code. I also write [essays on learning and problem solving](https://markus-baumann.github.io/posts/). |
 | [Quantum Reservoir Computing](https://github.com/eybmits/qrc-learning-platform) | My [five-part guide](https://eybmits.github.io/qrc-learning-platform/) explains how to use the dynamics of a quantum system to make predictions. Flashcards help you review the key ideas. |
 | [Memry](https://github.com/eybmits/spaced-repetition-tutor) | I built Memry to combine spaced repetition with feedback on written answers. You can ask follow-up questions or apply the same idea to a new problem. |
