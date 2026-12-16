@@ -41,20 +41,17 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 ✓ Accepted · 🏆 Best Paper Award (IEEE QAI 2026; QCE ’26 QGDD track)
 
-## Projects
+## Selected projects
 
-| Project | Focus |
+| Project | Overview |
 |---|---|
-| [Wolfram S Combinator Challenge](https://github.com/eybmits/pure-s-two-scan-universality) | My proposed solution to the [$20,000 challenge](https://www.combinatorprize.org/) simulates Turing machines by parallel innermost S-reduction, with proofs in Lean. |
-| [Vibe Shuffle](https://github.com/eybmits/vibe-shuffle) | Browser-based study comparing sensor-guided and random song selection using listeners' ratings of mood fit. |
-| [Longevity Logbook](https://github.com/eybmits/longevity-logbook) | Terminal-first training logbook with editable strength programming. |
-| [100x100 Pomodoro](https://github.com/eybmits/pomodoro-100x100) | Minimal Pomodoro tracker for repeated focused work sessions. |
+| [Wolfram S Combinator Challenge](https://github.com/eybmits/pure-s-two-scan-universality) | Can the S combinator alone simulate a Turing machine? My [proposed solution](https://github.com/eybmits/pure-s-two-scan-universality/blob/main/direct-emulation/Direct_S_Emulation.pdf) uses parallel innermost reduction. The repository includes proofs in Lean and a runnable example. |
+| [100×100 Pomodoro](https://github.com/eybmits/pomodoro-100x100) | I built a [practice timer](https://eybmits.github.io/pomodoro-100x100/) around a goal of 100 focused sessions for each of 100 skills. It keeps your notes and progress in your browser. |
 
-## Documentation and tools
+## Research and learning resources
 
-| Project | Focus |
+| Resource | What you’ll find |
 |---|---|
-| [Research Website](https://github.com/eybmits/research-website) | Public website and research identity hub. |
-| [QRC Learning Platform](https://github.com/eybmits/qrc-learning-platform) | Learning site for Quantum Reservoir Computing concepts and flashcards. |
-| [Spaced-Repetition Tutor](https://github.com/eybmits/spaced-repetition-tutor) | Spaced-repetition and LLM tutoring loops for learning workflows. |
-| [macOS Writing Assistant](https://github.com/eybmits/writing-assistant-macos) | Sentence-level German and English correction with fast undo. |
+| [Research website](https://github.com/eybmits/research-website) | I share [selected papers and their code](https://markus-baumann.github.io/) alongside [essays on learning and problem solving](https://markus-baumann.github.io/posts/). |
+| [Quantum Reservoir Computing](https://github.com/eybmits/qrc-learning-platform) | My [five-part guide](https://eybmits.github.io/qrc-learning-platform/) explains how to use the dynamics of a quantum system to make predictions. Flashcards help you review the key ideas. |
+| [Memry](https://github.com/eybmits/spaced-repetition-tutor) | I built Memry to combine spaced repetition with feedback on written answers. You can ask follow-up questions or apply the same idea to a new problem. |
