@@ -2,7 +2,7 @@
 
 I'm Markus Baumann, a researcher at LMU Munich and the QAR-Lab.
 
-I study classical and quantum information. Every computation is a physical process. So which problems can we solve faster by exploiting quantum mechanics, and by how much? I approach this question from both sides, designing quantum algorithms and using complexity theory to find lower bounds on the work any classical algorithm must do.
+I study classical and quantum information. Every computation is a physical process. So which problems can we solve faster by exploiting quantum mechanics, and by how much?
 
 Beyond these topics, I work on **AI for scientific research** itself. I use and study AI across the whole research process, from forming hypotheses and designing and running experiments to weighing the evidence and writing up results that others can reproduce. My goal is to find out how far AI can take science, and to make research faster, more transparent and easier to verify.
 
