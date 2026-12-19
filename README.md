@@ -15,17 +15,17 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 ## Research with AI
 
-<p align="center"><a href="https://github.com/eybmits/100-big-but-tractable-open-problems"><img src="https://raw.githubusercontent.com/eybmits/100-big-but-tractable-open-problems/main/assets/in-search-of-proof.png" alt="In Search of Proof" width="32%"></a> <a href="https://github.com/eybmits/proofs-in-passing"><img src="https://raw.githubusercontent.com/eybmits/proofs-in-passing/main/assets/proofs-in-passing.png" alt="Proofs in Passing" width="32%"></a> <a href="https://github.com/eybmits/research-marginalia"><img src="https://raw.githubusercontent.com/eybmits/research-marginalia/main/assets/research-marginalia.png" alt="Research Marginalia" width="32%"></a></p>
+<p align="center"><a href="https://github.com/eybmits/100-big-but-tractable-open-problems"><img src="https://raw.githubusercontent.com/eybmits/100-big-but-tractable-open-problems/main/assets/ai-for-open-problems.png" alt="AI for Open Problems" width="32%"></a> <a href="https://github.com/eybmits/proofs-in-passing"><img src="https://raw.githubusercontent.com/eybmits/proofs-in-passing/main/assets/theorems-and-proofs.png" alt="Theorems and Proofs" width="32%"></a> <a href="https://github.com/eybmits/research-marginalia"><img src="https://raw.githubusercontent.com/eybmits/research-marginalia/main/assets/exploratory-research.png" alt="Exploratory Research" width="32%"></a></p>
 
-### [In Search of Proof](https://github.com/eybmits/100-big-but-tractable-open-problems) — Tackling 100 open problems with AI
+### [AI for Open Problems](https://github.com/eybmits/100-big-but-tractable-open-problems)
 
-I choose questions in mathematics, computer science and physics. I use publicly available AI to develop proofs, look for counterexamples and test each argument. [Read the research reports](https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/research/README.md).
+I’m working on 100 open problems in mathematics, computer science and physics. I use publicly available AI to develop proofs, look for counterexamples and test each argument. [Read the research reports](https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/research/README.md).
 
-### [Proofs in Passing](https://github.com/eybmits/proofs-in-passing) — Answering questions that arise along the way
+### [Theorems and Proofs](https://github.com/eybmits/proofs-in-passing)
 
 When a side question in my research leads to a proof, a counterexample or an algorithm, I write up the full argument here.
 
-### [Research Marginalia](https://github.com/eybmits/research-marginalia/tree/main/papers#readme) — Sharing short studies others can build on
+### [Exploratory Research](https://github.com/eybmits/research-marginalia/tree/main/papers#readme)
 
 My notes cover pilot studies, benchmarks and negative results. Each one explains what I tried and what the evidence supports.
 
