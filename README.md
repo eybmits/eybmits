@@ -19,7 +19,7 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 ### [AI for Open Problems](https://github.com/eybmits/100-big-but-tractable-open-problems)
 
-I’m working on 100 open problems in mathematics, computer science and physics. I use publicly available AI to develop proofs, look for counterexamples and test each argument. [Read the research reports](https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/research/README.md).
+I’m working on 100 open problems in mathematics, computer science and physics.
 
 ### [Theorems and Proofs](https://github.com/eybmits/proofs-in-passing)
 
