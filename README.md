@@ -17,11 +17,17 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 <p align="center"><a href="https://github.com/eybmits/100-big-but-tractable-open-problems"><img src="https://raw.githubusercontent.com/eybmits/100-big-but-tractable-open-problems/main/assets/in-search-of-proof.png" alt="In Search of Proof" width="32%"></a> <a href="https://github.com/eybmits/proofs-in-passing"><img src="https://raw.githubusercontent.com/eybmits/proofs-in-passing/main/assets/proofs-in-passing.png" alt="Proofs in Passing" width="32%"></a> <a href="https://github.com/eybmits/research-marginalia"><img src="https://raw.githubusercontent.com/eybmits/research-marginalia/main/assets/research-marginalia.png" alt="Research Marginalia" width="32%"></a></p>
 
-<p><a href="https://github.com/eybmits/100-big-but-tractable-open-problems">In Search of Proof</a> is my effort to solve 100 open problems in mathematics, computer science and physics. I pick the questions and use publicly available AI to explore proofs, look for counterexamples and test each argument.<br><a href="https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/research/README.md">Research reports</a> · <a href="https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/RESEARCH.md">Research methods</a></p>
+### [In Search of Proof](https://github.com/eybmits/100-big-but-tractable-open-problems) — Tackling 100 open problems with AI
 
-<p><a href="https://github.com/eybmits/proofs-in-passing">Proofs in Passing</a> collects theorems and proofs we discovered while working on other problems.</p>
+I choose questions in mathematics, computer science and physics. I use publicly available AI to develop proofs, look for counterexamples and test each argument. [Read the research reports](https://github.com/eybmits/100-big-but-tractable-open-problems/blob/main/research/README.md).
 
-<p><a href="https://github.com/eybmits/research-marginalia/tree/main/papers#readme">Research Marginalia</a> brings together studies that could become papers in their own right. We share them as short notes so others can pick up where we left off.</p>
+### [Proofs in Passing](https://github.com/eybmits/proofs-in-passing) — Answering questions that arise along the way
+
+When a side question in my research leads to a proof, a counterexample or an algorithm, I write up the full argument here.
+
+### [Research Marginalia](https://github.com/eybmits/research-marginalia/tree/main/papers#readme) — Sharing short studies others can build on
+
+My notes cover pilot studies, benchmarks and negative results. Each one explains what I tried and what the evidence supports.
 
 ## Open Research
 
