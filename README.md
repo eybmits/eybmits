@@ -15,19 +15,26 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 ## Research with AI
 
-<p align="center"><a href="https://github.com/eybmits/100-big-but-tractable-open-problems"><img src="https://raw.githubusercontent.com/eybmits/100-big-but-tractable-open-problems/main/assets/ai-for-open-problems.png" alt="AI for Open Problems" width="32%"></a> <a href="https://github.com/eybmits/proofs-in-passing"><img src="https://raw.githubusercontent.com/eybmits/proofs-in-passing/main/assets/theorems-and-proofs.png" alt="Theorems and Proofs" width="32%"></a> <a href="https://github.com/eybmits/research-marginalia"><img src="https://raw.githubusercontent.com/eybmits/research-marginalia/main/assets/exploratory-research.png" alt="Exploratory Research" width="32%"></a></p>
-
-### [AI for Open Problems](https://github.com/eybmits/100-big-but-tractable-open-problems)
-
-I’m working on 100 open problems in mathematics, computer science and physics.
-
-### [Theorems and Proofs](https://github.com/eybmits/proofs-in-passing)
-
-When a side question in my research leads to a proof, a counterexample or an algorithm, I write up the full argument here.
-
-### [Exploratory Research](https://github.com/eybmits/research-marginalia/tree/main/papers#readme)
-
-My notes cover pilot studies, benchmarks and negative results. Each one explains what I tried and what the evidence supports.
+<table>
+  <tr>
+    <td width="45%" align="center">
+      <a href="https://github.com/eybmits/100-big-but-tractable-open-problems" title="Open AI for Open Problems on GitHub"><img src="https://raw.githubusercontent.com/eybmits/100-big-but-tractable-open-problems/main/assets/ai-for-open-problems.png" alt="AI for Open Problems" width="100%"><br><strong>View repository</strong></a>
+    </td>
+    <td>I’m working on 100 open problems in mathematics, computer science and physics.</td>
+  </tr>
+  <tr>
+    <td width="45%" align="center">
+      <a href="https://github.com/eybmits/proofs-in-passing" title="Open Theorems and Proofs on GitHub"><img src="https://raw.githubusercontent.com/eybmits/proofs-in-passing/main/assets/theorems-and-proofs.png" alt="Theorems and Proofs" width="100%"><br><strong>View repository</strong></a>
+    </td>
+    <td>When a side question in my research leads to a proof, a counterexample or an algorithm, I write up the full argument here.</td>
+  </tr>
+  <tr>
+    <td width="45%" align="center">
+      <a href="https://github.com/eybmits/research-marginalia" title="Open Exploratory Research on GitHub"><img src="https://raw.githubusercontent.com/eybmits/research-marginalia/main/assets/exploratory-research.png" alt="Exploratory Research" width="100%"><br><strong>View repository</strong></a>
+    </td>
+    <td>My notes cover pilot studies, benchmarks and negative results. Each one explains what I tried and what the evidence supports.</td>
+  </tr>
+</table>
 
 ## Open Research
 
