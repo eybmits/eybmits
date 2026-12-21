@@ -16,19 +16,19 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 ## Research with AI
 
 <p>
-  <a href="https://github.com/eybmits/100-big-but-tractable-open-problems" title="Open AI for Open Problems on GitHub"><img align="left" width="37%" src="https://raw.githubusercontent.com/eybmits/100-big-but-tractable-open-problems/main/assets/ai-for-open-problems.png" alt="AI for Open Problems"><img align="left" src="assets/row-space.svg" width="1" height="57" alt=""></a>
+  <a href="https://github.com/eybmits/100-big-but-tractable-open-problems" title="Open AI for Open Problems on GitHub"><img align="left" width="37%" src="https://raw.githubusercontent.com/eybmits/100-big-but-tractable-open-problems/main/assets/ai-for-open-problems.png" alt="AI for Open Problems"><img align="left" src="assets/row-space.svg" width="2" height="66" alt=""></a>
   I’m working on 100 open problems in mathematics, computer science and physics.<br>
   <a href="https://github.com/eybmits/100-big-but-tractable-open-problems"><strong>Explore the problems&nbsp;→</strong></a><br clear="left">
 </p>
 
 <p>
-  <a href="https://github.com/eybmits/proofs-in-passing" title="Open Theorems and Proofs on GitHub"><img align="left" width="37%" src="https://raw.githubusercontent.com/eybmits/proofs-in-passing/main/assets/theorems-and-proofs.png" alt="Theorems and Proofs"><img align="left" src="assets/row-space.svg" width="1" height="82" alt=""></a>
+  <a href="https://github.com/eybmits/proofs-in-passing" title="Open Theorems and Proofs on GitHub"><img align="left" width="37%" src="https://raw.githubusercontent.com/eybmits/proofs-in-passing/main/assets/theorems-and-proofs.png" alt="Theorems and Proofs"><img align="left" src="assets/row-space.svg" width="2" height="88" alt=""></a>
   When a side question in my research leads to a proof, a counterexample or an algorithm, I write up the full argument here.<br>
   <a href="https://github.com/eybmits/proofs-in-passing"><strong>Read the proofs&nbsp;→</strong></a><br clear="left">
 </p>
 
 <p>
-  <a href="https://github.com/eybmits/research-marginalia" title="Open Exploratory Research on GitHub"><img align="left" width="37%" src="https://raw.githubusercontent.com/eybmits/research-marginalia/main/assets/exploratory-research.png" alt="Exploratory Research"><img align="left" src="assets/row-space.svg" width="1" height="82" alt=""></a>
+  <a href="https://github.com/eybmits/research-marginalia" title="Open Exploratory Research on GitHub"><img align="left" width="37%" src="https://raw.githubusercontent.com/eybmits/research-marginalia/main/assets/exploratory-research.png" alt="Exploratory Research"><img align="left" src="assets/row-space.svg" width="2" height="128" alt=""></a>
   Some of these studies could grow into significant papers in their own right. For now, I’m leaving them open, documenting what I tried, what the evidence supports, and where the research could go next.<br>
   <a href="https://github.com/eybmits/research-marginalia"><strong>Browse the studies&nbsp;→</strong></a><br clear="left">
 </p>
