@@ -55,7 +55,7 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 | Project | Overview |
 |---|---|
-| [Wolfram S Combinator Challenge](https://github.com/eybmits/pure-s-two-scan-universality) | Can the S combinator alone simulate a Turing machine? My [proposed solution](https://github.com/eybmits/pure-s-two-scan-universality/blob/main/direct-emulation/Direct_S_Emulation.pdf) uses parallel innermost reduction. The repository includes proofs in Lean and a runnable example. |
+| [Wolfram S Combinator Challenge](https://github.com/eybmits/pure-s-two-scan-universality/tree/s-combinator-universal/universality) | Is the S combinator alone computation universal? My [proposed solution](https://github.com/eybmits/pure-s-two-scan-universality/blob/s-combinator-universal/universality/S_combinator_universal.pdf) proves that it is, using standard parallel reduction and one fixed finite automaton to read the result. The repository includes proofs in Lean and runnable examples. |
 | [100×100 Pomodoro](https://github.com/eybmits/pomodoro-100x100) | I built a [practice timer](https://eybmits.github.io/pomodoro-100x100/) around a goal of 100 focused sessions for each of 100 skills. It keeps your notes and progress in your browser. |
 
 ## Research and learning resources
