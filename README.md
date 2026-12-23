@@ -29,7 +29,7 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 <p>
   <a href="https://github.com/eybmits/research-marginalia" title="Open Exploratory Research on GitHub"><img align="left" width="37%" src="https://raw.githubusercontent.com/eybmits/research-marginalia/main/assets/exploratory-research.png" alt="Exploratory Research"><img align="left" src="assets/row-space.svg" width="2" height="128" alt=""></a>
-  These studies can grow into significant papers in their own right. I document what I tried, what the evidence supports, and where the research could go next.<br>
+  These studies can grow into significant papers in their own right. I’m not developing them further at the moment, but I document what I tried, what the evidence supports, and where the research could go next.<br>
   <a href="https://github.com/eybmits/research-marginalia"><strong>Browse the studies&nbsp;→</strong></a><br clear="left">
 </p>
 
