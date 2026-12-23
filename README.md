@@ -17,8 +17,8 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 <p>
   <a href="https://github.com/eybmits/100-big-but-tractable-open-problems" title="Open AI for Open Problems on GitHub"><img align="left" width="37%" src="https://raw.githubusercontent.com/eybmits/100-big-but-tractable-open-problems/main/assets/ai-for-open-problems.png" alt="AI for Open Problems"><img align="left" src="assets/row-space.svg" width="2" height="66" alt=""></a>
-  I document open problems that were solved with AI: which ones, how, and with what kind of algorithm.<br>
-  <a href="https://github.com/eybmits/100-big-but-tractable-open-problems"><strong>See what AI has solved&nbsp;→</strong></a><br clear="left">
+  I try to solve open problems with AI and document each one I solve: how it was solved and with what kind of algorithm.<br>
+  <a href="https://github.com/eybmits/100-big-but-tractable-open-problems"><strong>Follow the progress&nbsp;→</strong></a><br clear="left">
 </p>
 
 <p>
