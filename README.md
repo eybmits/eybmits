@@ -51,17 +51,12 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 ✓ Accepted · 🏆 Best Paper Award (IEEE QAI 2026; QCE ’26 QGDD track)
 
-## Selected projects
+## Projects
 
-| Project | Overview |
-|---|---|
-| [Wolfram S Combinator Challenge](https://github.com/eybmits/pure-s-two-scan-universality/tree/s-combinator-universal/universality) | Is the S combinator alone computation universal? My [proposed solution](https://github.com/eybmits/pure-s-two-scan-universality/blob/s-combinator-universal/universality/S_combinator_universal.pdf) proves that it is, using standard parallel reduction and one fixed finite automaton to read the result. The repository includes proofs in Lean and runnable examples. |
-| [100×100 Pomodoro](https://github.com/eybmits/pomodoro-100x100) | I built a [practice timer](https://eybmits.github.io/pomodoro-100x100/) around a goal of 100 focused sessions for each of 100 skills. It keeps your notes and progress in your browser. |
+| Project | What it is | GitHub |
+|---|---|:---:|
+| [Fernweh](https://eybmits.github.io/fernweh-germany/) | A road-trip atlas of Germany’s 10,000 best places. | <a href="https://github.com/eybmits/fernweh-germany#gh-light-mode-only" title="eybmits/fernweh-germany"><img src="https://raw.githubusercontent.com/eybmits/eybmits/main/assets/github-black.svg" width="22" alt="View eybmits/fernweh-germany on GitHub"></a><a href="https://github.com/eybmits/fernweh-germany#gh-dark-mode-only" title="eybmits/fernweh-germany"><img src="https://raw.githubusercontent.com/eybmits/eybmits/main/assets/github-white.svg" width="22" alt="View eybmits/fernweh-germany on GitHub"></a> |
+| [100x100 Pomodoro](https://eybmits.github.io/pomodoro-100x100/) | 100 focused sessions in each of 100 skills. | <a href="https://github.com/eybmits/pomodoro-100x100#gh-light-mode-only" title="eybmits/pomodoro-100x100"><img src="https://raw.githubusercontent.com/eybmits/eybmits/main/assets/github-black.svg" width="22" alt="View eybmits/pomodoro-100x100 on GitHub"></a><a href="https://github.com/eybmits/pomodoro-100x100#gh-dark-mode-only" title="eybmits/pomodoro-100x100"><img src="https://raw.githubusercontent.com/eybmits/eybmits/main/assets/github-white.svg" width="22" alt="View eybmits/pomodoro-100x100 on GitHub"></a> |
+| [QRC learning platform](https://eybmits.github.io/qrc-learning-platform/) | A five-part course on quantum reservoir computing, with spaced repetition. | <a href="https://github.com/eybmits/qrc-learning-platform#gh-light-mode-only" title="eybmits/qrc-learning-platform"><img src="https://raw.githubusercontent.com/eybmits/eybmits/main/assets/github-black.svg" width="22" alt="View eybmits/qrc-learning-platform on GitHub"></a><a href="https://github.com/eybmits/qrc-learning-platform#gh-dark-mode-only" title="eybmits/qrc-learning-platform"><img src="https://raw.githubusercontent.com/eybmits/eybmits/main/assets/github-white.svg" width="22" alt="View eybmits/qrc-learning-platform on GitHub"></a> |
 
-## Research and learning resources
-
-| Resource | What you’ll find |
-|---|---|
-| [Personal website](https://markus-baumann.github.io/) | Who I am and what I’m working on now, with my latest papers and their code. I also write [essays](https://markus-baumann.github.io/posts/). |
-| [Quantum Reservoir Computing](https://github.com/eybmits/qrc-learning-platform) | My [five-part guide](https://eybmits.github.io/qrc-learning-platform/) explains how to use the dynamics of a quantum system to make predictions. Flashcards help you review the key ideas. |
-| [Memry](https://github.com/eybmits/spaced-repetition-tutor) | I built Memry to combine spaced repetition with feedback on written answers. You can ask follow-up questions or apply the same idea to a new problem. |
+[All projects&nbsp;→](https://markus-baumann.github.io/projects/)
