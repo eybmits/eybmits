@@ -15,22 +15,10 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 
 ## Research with AI
 
-<p>
-  <a href="https://github.com/eybmits/100-big-but-tractable-open-problems" title="Open AI for Open Problems on GitHub"><img align="left" width="37%" src="https://raw.githubusercontent.com/eybmits/100-big-but-tractable-open-problems/main/assets/ai-for-open-problems.png" alt="AI for Open Problems"><img align="left" src="assets/row-space.svg" width="2" height="66" alt=""></a>
-  I try to solve open problems with AI and document each one I solve: how it was solved and with what kind of algorithm.<br>
-  <a href="https://github.com/eybmits/100-big-but-tractable-open-problems"><strong>Follow the progress&nbsp;→</strong></a><br clear="left">
-</p>
-
-<p>
-  <a href="https://github.com/eybmits/proofs-in-passing" title="Open Theorems and Proofs on GitHub"><img align="left" width="37%" src="https://raw.githubusercontent.com/eybmits/proofs-in-passing/main/assets/theorems-and-proofs.png" alt="Theorems and Proofs"><img align="left" src="assets/row-space.svg" width="2" height="88" alt=""></a>
-  When a side question in my research leads to a proof, a counterexample or an algorithm, I write up the full argument here.<br>
-  <a href="https://github.com/eybmits/proofs-in-passing"><strong>Read the proofs&nbsp;→</strong></a><br clear="left">
-</p>
-
-<p>
-  <a href="https://github.com/eybmits/research-marginalia" title="Open Exploratory Research on GitHub"><img align="left" width="37%" src="https://raw.githubusercontent.com/eybmits/research-marginalia/main/assets/exploratory-research.png" alt="Exploratory Research"><img align="left" src="assets/row-space.svg" width="2" height="128" alt=""></a>
-  These studies can grow into significant papers in their own right. I’m not developing them further at the moment, but I document what I tried, what the evidence supports, and where the research could go next.<br>
-  <a href="https://github.com/eybmits/research-marginalia"><strong>Browse the studies&nbsp;→</strong></a><br clear="left">
+<p align="center">
+  <a href="https://github.com/eybmits/100-big-but-tractable-open-problems"><img src="assets/research-ai/cover-orbits.svg" width="31%" alt="AI for Open Problems"></a>&nbsp;
+  <a href="https://github.com/eybmits/proofs-in-passing"><img src="assets/research-ai/cover-prism.svg" width="31%" alt="Theorems and Proofs"></a>&nbsp;
+  <a href="https://github.com/eybmits/research-marginalia"><img src="assets/research-ai/cover-curves.svg" width="31%" alt="Exploratory Research"></a>
 </p>
 
 ## Open Research
