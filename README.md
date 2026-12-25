@@ -6,7 +6,13 @@ I study classical and quantum information. Every computation is a physical proce
 
 Beyond these topics, I work on **AI for scientific research** itself. I use and study AI across the whole research process, from forming hypotheses and designing and running experiments to weighing the evidence and writing up results that others can reproduce. My goal is to find out how far AI can take science, and to make research faster, more transparent and easier to verify.
 
-[Website](https://markus-baumann.github.io/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=gjjgrw0AAAAJ) · [LMU profile](https://www.ifi.lmu.de/mvs/de/team/kontaktseite/markus-baumann-eb504667.html) · [QAR-Lab](https://qarlab.de/en/) · [Email](mailto:markus.baumann@campus.lmu.de)
+<p>
+  <a href="https://markus-baumann.github.io/"><picture><source media="(max-width: 374px)" srcset="assets/profile-links/website-compact.svg"><img src="assets/profile-links/website.svg" alt="Website"></picture></a>
+  <a href="https://scholar.google.com/citations?hl=en&amp;user=gjjgrw0AAAAJ"><picture><source media="(max-width: 374px)" srcset="assets/profile-links/scholar-compact.svg"><img src="assets/profile-links/scholar.svg" alt="Google Scholar"></picture></a>
+  <a href="https://www.ifi.lmu.de/mvs/de/team/kontaktseite/markus-baumann-eb504667.html"><picture><source media="(max-width: 374px)" srcset="assets/profile-links/lmu-compact.svg"><img src="assets/profile-links/lmu.svg" alt="LMU profile"></picture></a>
+  <a href="https://qarlab.de/en/"><picture><source media="(max-width: 374px)" srcset="assets/profile-links/qar-compact.svg"><img src="assets/profile-links/qar.svg" alt="QAR-Lab"></picture></a>
+  <a href="mailto:markus.baumann@campus.lmu.de"><picture><source media="(max-width: 374px)" srcset="assets/profile-links/email-compact.svg"><img src="assets/profile-links/email.svg" alt="Email"></picture></a>
+</p>
 
 ## What I’m currently working on
 
