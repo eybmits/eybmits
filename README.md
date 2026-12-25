@@ -16,9 +16,9 @@ Beyond these topics, I work on **AI for scientific research** itself. I use and 
 ## Research with AI
 
 <p align="center">
-  <a href="https://github.com/eybmits/100-big-but-tractable-open-problems"><img src="assets/research-ai/cover-orbits.svg" width="31%" alt="AI for Open Problems"></a>&nbsp;
-  <a href="https://github.com/eybmits/proofs-in-passing"><img src="assets/research-ai/cover-prism.svg" width="31%" alt="Theorems and Proofs"></a>&nbsp;
-  <a href="https://github.com/eybmits/research-marginalia"><img src="assets/research-ai/cover-curves.svg" width="31%" alt="Exploratory Research"></a>
+  <a href="https://github.com/eybmits/100-big-but-tractable-open-problems"><picture><source media="(max-width: 575px)" srcset="assets/research-ai/cover-orbits-mobile.svg"><img src="assets/research-ai/cover-orbits.svg" width="31%" alt="AI for Open Problems — Which principles help us solve more problems with AI?"></picture></a>&nbsp;
+  <a href="https://github.com/eybmits/proofs-in-passing"><picture><source media="(max-width: 575px)" srcset="assets/research-ai/cover-prism-mobile.svg"><img src="assets/research-ai/cover-prism.svg" width="31%" alt="Theorems and Proofs — Theorems and proofs I discovered along the way."></picture></a>&nbsp;
+  <a href="https://github.com/eybmits/research-marginalia"><picture><source media="(max-width: 575px)" srcset="assets/research-ai/cover-curves-mobile.svg"><img src="assets/research-ai/cover-curves.svg" width="31%" alt="Exploratory Research — Research directions I’ve left open for others to explore."></picture></a>
 </p>
 
 ## Open Research
